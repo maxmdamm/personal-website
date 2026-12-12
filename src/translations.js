@@ -6,7 +6,7 @@ export const translations = {
       portfolio: 'Portfolio'
     },
     footer: {
-      tagline: 'Student. Team Principal. Datengetrieben.',
+      tagline: 'Student. Marketing & Finance. Datengetrieben.',
       navTitle: 'Navigation',
       contactTitle: 'Kontakt',
       socialTitle: 'Social'
@@ -16,14 +16,14 @@ export const translations = {
       hero: {
         eyebrow: 'Hi, ich bin Max.',
         prefix: 'Ich bin',
-        rotating: ['Student.', 'Team Principal.', 'Tool-Builder.', 'Notion Consultant.'],
+        rotating: ['Student.', 'Head of Marketing & Finance.', 'Tool-Builder.', 'Notion Consultant.'],
         intro: 'Ich bringe Menschen, Prozesse und Daten so zusammen, dass am Ende ein Rennauto auf der Strecke steht. Und wo mir Werkzeuge fehlen, baue ich sie selbst.',
         ctaPrimary: 'Zum Portfolio',
         ctaSecondary: 'Über mich',
         scroll: 'Scrollen'
       },
       focus: [
-        { icon: 'groups', title: 'Teams führen', desc: 'Als Team Principal koordiniere ich das Lions Racing Team: Personal, Events und Sponsoren.' },
+        { icon: 'groups', title: 'Teams führen', desc: 'Bis August 2026 Team Principal des Lions Racing Teams, heute dort Head of Marketing & Finance.' },
         { icon: 'build', title: 'Tools bauen', desc: 'Wo Werkzeuge fehlen, schreibe ich sie selbst, zum Beispiel das CCBOM-Tool für unser Cost Event.' },
         { icon: 'workspace_premium', title: 'Notion', desc: 'Certified Notion Consultant: Strukturen und Workflows, die Teams wirklich nutzen.' },
         { icon: 'movie', title: 'Video & Sound', desc: 'Die kreative Seite: Schnitt und Sound Design mit DaVinci Resolve und Adobe Audition.' }
@@ -50,15 +50,15 @@ export const translations = {
         ],
         items: [
           { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] },
+          { title: '42 Piscine', cat: 'learning', icon: 'terminal', tags: ['C', 'Shell', 'Git'] },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
-          { title: '42 Piscine', cat: 'learning', icon: 'terminal', tags: ['C', 'Shell', 'Git'] }
+          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
         all: 'Alle Projekte ansehen'
       },
       showcase: {
         title: 'Menschen. Prozesse. Daten.',
-        desc: 'Ich studiere Technologie-orientiertes Management an der TU Braunschweig und leite als Team Principal das Lions Racing Team. Dazwischen: Marketing, Code und ein bisschen Kreativität.',
+        desc: 'Ich studiere Technologie-orientiertes Management an der TU Braunschweig, bin Head of Marketing & Finance im Lions Racing Team und Werkstudent im Marketing bei FRIDA e.V. Dazwischen: Code und ein bisschen Kreativität.',
         ctaPrimary: 'Lebenslauf ansehen',
         ctaSecondary: 'Portfolio'
       },
@@ -78,7 +78,8 @@ export const translations = {
         title: 'Aktuelle Rollen.',
         subtitle: 'Was mich gerade beschäftigt.',
         items: [
-          { icon: 'sports_motorsports', role: 'Team Principal', org: 'Lions Racing Team' },
+          { icon: 'sports_motorsports', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
+          { icon: 'campaign', role: 'Werkstudent Marketing', org: 'FRIDA e.V.' },
           { icon: 'school', role: 'Student, B.Sc. Technologie-orientiertes Management', org: 'TU Braunschweig' },
           { icon: 'workspace_premium', role: 'Certified Notion Consultant', org: 'Notion' }
         ]
@@ -89,7 +90,7 @@ export const translations = {
         translation: 'Wenn du an dich glaubst, ist nicht einmal der Himmel deine Grenze.',
       },
       stats: [
-        { value: 8, label: 'Stationen im Lebenslauf' },
+        { value: 10, label: 'Stationen im Lebenslauf' },
         { value: 13, label: 'Skills im Tech Arsenal' },
         { value: 4, label: 'Projekte im Portfolio' },
         { value: 5, label: 'Wochen 42 Piscine' }
@@ -100,7 +101,8 @@ export const translations = {
         items: [
           { platform: 'LinkedIn', handle: 'in/maxmdamm', desc: 'Lebenslauf, Team und Projekte.', link: 'https://linkedin.com/in/maxmdamm' },
           { platform: 'YouTube', handle: '@maxmdamm', desc: 'Videos und die kreative Seite.', link: 'https://youtube.com/@maxmdamm' },
-          { platform: 'Instagram', handle: '@maxmdamm', desc: 'Einblicke zwischendurch.', link: 'https://instagram.com/maxmdamm' }
+          { platform: 'Instagram', handle: '@maxmdamm', desc: 'Einblicke zwischendurch.', link: 'https://instagram.com/maxmdamm' },
+          { platform: 'GitHub', handle: '@maxmdamm', desc: 'Code, Tools und diese Website.', link: 'https://github.com/maxmdamm' }
         ],
         open: 'Öffnen'
       },
@@ -117,15 +119,27 @@ export const translations = {
       titleHighlight: "Lebenslauf",
       title2: ".",
       subtitle: "Si crees en ti, ni el cielo será tu límite.",
-      description: "Ich studiere Technologie-orientiertes Management an der TU Braunschweig und leite als Team Principal das Lions Racing Team. Mein Ding: Menschen, Prozesse und Daten so zusammenzubringen, dass am Ende ein Rennauto auf der Strecke steht.\n\nWo mir Werkzeuge fehlen, baue ich sie selbst, wie das CCBOM-Tool für unser Cost Event. Außerdem bin ich Certified Notion Consultant. Und wenn ich nicht in der Werkstatt bin, lebe ich meine kreative Seite mit Video und Sound aus.",
+      description: "Ich studiere Technologie-orientiertes Management an der TU Braunschweig. Im Lions Racing Team war ich bis August 2026 Team Principal, seitdem bin ich Head of Marketing & Finance. Außerdem arbeite ich als Werkstudent im Marketing bei FRIDA e.V. Mein Ding: Menschen, Prozesse und Daten so zusammenzubringen, dass am Ende ein Rennauto auf der Strecke steht.\n\nWo mir Werkzeuge fehlen, baue ich sie selbst, wie das CCBOM-Tool für unser Cost Event. Außerdem bin ich Certified Notion Consultant. Und wenn ich nicht in der Werkstatt bin, lebe ich meine kreative Seite mit Video und Sound aus.",
       skills: ["Teamführung", "Sponsoring", "Eventmanagement", "Marketing", "Python", "JavaScript", "React", "Tailwind CSS", "C", "Git", "Notion", "DaVinci Resolve", "Adobe Audition"],
       techTitle: "Tech Arsenal",
       timeline: [
         {
-          year: "2024 - heute",
+          year: "08/2026 - heute",
+          role: "Head of Marketing & Finance",
+          company: "Lions Racing Team",
+          desc: "Seit August 2026 verantwortlich für Marketing und Finanzen des Formula-Student-Teams."
+        },
+        {
+          year: "07/2026 - heute",
+          role: "Werkstudent Marketing",
+          company: "FRIDA e.V.",
+          desc: "Werkstudent im Marketing."
+        },
+        {
+          year: "2024 - 08/2026",
           role: "Team Principal & Formula Student",
           company: "Lions Racing Team",
-          desc: "Start im Bereich Organisation und Marketing (Businessplan & Eventmanagement). Seit 2024 Team Principal. Hauptaufgaben: Teamkoordination, Eventmanagement, Personalmanagement, Sponsorenakquise und -betreuung."
+          desc: "Start im Bereich Organisation und Marketing (Businessplan & Eventmanagement). Von 2024 bis August 2026 Team Principal. Hauptaufgaben: Teamkoordination, Eventmanagement, Personalmanagement, Sponsorenakquise und -betreuung."
         },
         {
           year: "2024 - heute",
@@ -185,7 +199,7 @@ export const translations = {
         },
         {
           title: "Lions Racing Team",
-          desc: "Team Principal des Formula-Student-Teams der TU Braunschweig: Teamkoordination, Personal, Events sowie Sponsorenakquise und -betreuung.",
+          desc: "Formula-Student-Team der TU Braunschweig. Bis August 2026 Team Principal (Teamkoordination, Personal, Events, Sponsorenakquise und -betreuung), seitdem Head of Marketing & Finance.",
           tags: ["Leadership", "Sponsoring", "Eventmanagement"],
           span: "md:col-span-1 md:row-span-1",
           imgClass: "bg-gradient-to-br from-lightblue/20 to-navy"
@@ -215,7 +229,7 @@ export const translations = {
       portfolio: 'Portfolio'
     },
     footer: {
-      tagline: 'Student. Team Principal. Data-Driven.',
+      tagline: 'Student. Marketing & Finance. Data-Driven.',
       navTitle: 'Navigation',
       contactTitle: 'Contact',
       socialTitle: 'Social'
@@ -225,14 +239,14 @@ export const translations = {
       hero: {
         eyebrow: "Hi, I'm Max.",
         prefix: "I'm a",
-        rotating: ['Student.', 'Team Principal.', 'Tool Builder.', 'Notion Consultant.'],
+        rotating: ['Student.', 'Head of Marketing & Finance.', 'Tool Builder.', 'Notion Consultant.'],
         intro: 'I bring people, processes and data together so that a race car ends up on track. And where tools are missing, I build them myself.',
         ctaPrimary: 'See the portfolio',
         ctaSecondary: 'About me',
         scroll: 'Scroll'
       },
       focus: [
-        { icon: 'groups', title: 'Leading teams', desc: 'As Team Principal I coordinate the Lions Racing Team: people, events and sponsors.' },
+        { icon: 'groups', title: 'Leading teams', desc: 'Team Principal of the Lions Racing Team until August 2026, now its Head of Marketing & Finance.' },
         { icon: 'build', title: 'Building tools', desc: 'Where tools are missing, I write them myself, like the CCBOM tool for our Cost Event.' },
         { icon: 'workspace_premium', title: 'Notion', desc: 'Certified Notion Consultant: structures and workflows that teams actually use.' },
         { icon: 'movie', title: 'Video & Sound', desc: 'The creative side: editing and sound design with DaVinci Resolve and Adobe Audition.' }
@@ -259,15 +273,15 @@ export const translations = {
         ],
         items: [
           { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] },
+          { title: '42 Piscine', cat: 'learning', icon: 'terminal', tags: ['C', 'Shell', 'Git'] },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
-          { title: '42 Piscine', cat: 'learning', icon: 'terminal', tags: ['C', 'Shell', 'Git'] }
+          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
         all: 'See all projects'
       },
       showcase: {
         title: 'People. Processes. Data.',
-        desc: 'I study Technology-oriented Management at TU Braunschweig and lead the Lions Racing Team as Team Principal. In between: marketing, code and a bit of creativity.',
+        desc: 'I study Technology-oriented Management at TU Braunschweig, I am Head of Marketing & Finance at the Lions Racing Team and a working student in marketing at FRIDA e.V. In between: code and a bit of creativity.',
         ctaPrimary: 'View the CV',
         ctaSecondary: 'Portfolio'
       },
@@ -287,7 +301,8 @@ export const translations = {
         title: 'Current Roles.',
         subtitle: 'What keeps me busy right now.',
         items: [
-          { icon: 'sports_motorsports', role: 'Team Principal', org: 'Lions Racing Team' },
+          { icon: 'sports_motorsports', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
+          { icon: 'campaign', role: 'Working Student Marketing', org: 'FRIDA e.V.' },
           { icon: 'school', role: 'Student, B.Sc. Technology-oriented Management', org: 'TU Braunschweig' },
           { icon: 'workspace_premium', role: 'Certified Notion Consultant', org: 'Notion' }
         ]
@@ -298,7 +313,7 @@ export const translations = {
         translation: 'If you believe in yourself, not even the sky is your limit.',
       },
       stats: [
-        { value: 8, label: 'Stations in my CV' },
+        { value: 10, label: 'Stations in my CV' },
         { value: 13, label: 'Skills in the Tech Arsenal' },
         { value: 4, label: 'Projects in the portfolio' },
         { value: 5, label: 'Weeks of 42 Piscine' }
@@ -309,7 +324,8 @@ export const translations = {
         items: [
           { platform: 'LinkedIn', handle: 'in/maxmdamm', desc: 'CV, team and projects.', link: 'https://linkedin.com/in/maxmdamm' },
           { platform: 'YouTube', handle: '@maxmdamm', desc: 'Videos and the creative side.', link: 'https://youtube.com/@maxmdamm' },
-          { platform: 'Instagram', handle: '@maxmdamm', desc: 'Glimpses in between.', link: 'https://instagram.com/maxmdamm' }
+          { platform: 'Instagram', handle: '@maxmdamm', desc: 'Glimpses in between.', link: 'https://instagram.com/maxmdamm' },
+          { platform: 'GitHub', handle: '@maxmdamm', desc: 'Code, tools and this website.', link: 'https://github.com/maxmdamm' }
         ],
         open: 'Open'
       },
@@ -326,15 +342,27 @@ export const translations = {
       titleHighlight: "CV",
       title2: ".",
       subtitle: "Si crees en ti, ni el cielo será tu límite.",
-      description: "I study Technology-oriented Management at TU Braunschweig and lead the Lions Racing Team as Team Principal. My thing: bringing people, processes and data together so that a race car ends up on track.\n\nWhere tools are missing, I build them myself, like the CCBOM tool for our Cost Event. I am also a Certified Notion Consultant. And when I am not in the workshop, I get creative with video and sound.",
+      description: "I study Technology-oriented Management at TU Braunschweig. At the Lions Racing Team I was Team Principal until August 2026 and have been Head of Marketing & Finance since. I also work as a working student in marketing at FRIDA e.V. My thing: bringing people, processes and data together so that a race car ends up on track.\n\nWhere tools are missing, I build them myself, like the CCBOM tool for our Cost Event. I am also a Certified Notion Consultant. And when I am not in the workshop, I get creative with video and sound.",
       skills: ["Leadership", "Sponsoring", "Event Management", "Marketing", "Python", "JavaScript", "React", "Tailwind CSS", "C", "Git", "Notion", "DaVinci Resolve", "Adobe Audition"],
       techTitle: "Tech Arsenal",
       timeline: [
         {
-          year: "2024 - present",
+          year: "08/2026 - present",
+          role: "Head of Marketing & Finance",
+          company: "Lions Racing Team",
+          desc: "Since August 2026 responsible for marketing and finance of the Formula Student team."
+        },
+        {
+          year: "07/2026 - present",
+          role: "Working Student Marketing",
+          company: "FRIDA e.V.",
+          desc: "Working student in marketing."
+        },
+        {
+          year: "2024 - 08/2026",
           role: "Team Principal & Formula Student",
           company: "Lions Racing Team",
-          desc: "Started in Organisation and Marketing (Business Plan & Event Management). Team Principal since 2024. Main tasks: Team Coordination, Event Management, Personnel Management, Sponsor Acquisition."
+          desc: "Started in Organisation and Marketing (Business Plan & Event Management). Team Principal from 2024 to August 2026. Main tasks: Team Coordination, Event Management, Personnel Management, Sponsor Acquisition."
         },
         {
           year: "2024 - present",
@@ -394,7 +422,7 @@ export const translations = {
         },
         {
           title: "Lions Racing Team",
-          desc: "Team Principal of TU Braunschweig's Formula Student team: team coordination, people, events, plus sponsor acquisition and care.",
+          desc: "TU Braunschweig's Formula Student team. Team Principal until August 2026 (team coordination, people, events, sponsor acquisition and care), Head of Marketing & Finance since.",
           tags: ["Leadership", "Sponsoring", "Event Management"],
           span: "md:col-span-1 md:row-span-1",
           imgClass: "bg-gradient-to-br from-lightblue/20 to-navy"

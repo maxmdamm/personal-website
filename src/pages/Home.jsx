@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
-import { motion, AnimatePresence, animate, useInView } from 'framer-motion'
+import { motion, AnimatePresence, animate, useInView, useScroll, useTransform, useReducedMotion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { FaLinkedinIn, FaYoutube, FaInstagram } from 'react-icons/fa'
+import { FaLinkedinIn, FaYoutube, FaInstagram, FaGithub } from 'react-icons/fa'
 import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
 import profilePic from '../assets/images/Profile Pic.png'
@@ -30,7 +30,21 @@ const staggerItem = {
   show: { opacity: 1, y: 0, transition: { type: 'spring', stiffness: 260, damping: 24 } }
 }
 
-const socialIcons = { LinkedIn: FaLinkedinIn, YouTube: FaYoutube, Instagram: FaInstagram }
+// Icon that drifts and tilts while the page scrolls past it
+function ScrollIcon({ children, distance = 24, tilt = 10, className = '' }) {
+  const ref = useRef(null)
+  const reduce = useReducedMotion()
+  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] })
+  const y = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [distance, -distance])
+  const rotate = useTransform(scrollYProgress, [0, 1], reduce ? [0, 0] : [-tilt, tilt])
+  return (
+    <motion.span ref={ref} style={{ y, rotate }} className={`inline-flex ${className}`}>
+      {children}
+    </motion.span>
+  )
+}
+
+const socialIcons = { LinkedIn: FaLinkedinIn, YouTube: FaYoutube, Instagram: FaInstagram, GitHub: FaGithub }
 
 function SectionTitle({ title, subtitle, center = true }) {
   return (
@@ -157,7 +171,7 @@ function Focus({ items }) {
             whileHover={{ y: -8 }}
           >
             <div className="w-16 h-16 rounded-full bg-navy border border-lightblue/20 shadow-lg flex items-center justify-center text-lightblue group-hover:bg-orange group-hover:text-navy group-hover:border-orange transition-colors duration-300">
-              <span className="material-icons text-3xl">{item.icon}</span>
+              <ScrollIcon distance={10} tilt={15}><span className="material-icons text-3xl">{item.icon}</span></ScrollIcon>
             </div>
             <h3 className="mt-6 text-lg font-bold text-offwhite group-hover:text-orange transition-colors">{item.title}</h3>
             <p className="mt-2 text-sm text-offwhite/60 leading-relaxed">{item.desc}</p>
@@ -233,7 +247,7 @@ function Spotlight({ t }) {
               transition={{ duration: 0.5, type: 'spring', bounce: 0.3 }}
               className="relative w-40 h-40 md:w-52 md:h-52 rounded-3xl glass-card border border-orange/30 flex items-center justify-center shadow-[0_0_60px_rgba(242,100,25,0.25)]"
             >
-              <span className="material-icons text-orange" style={{ fontSize: '5rem' }}>{slide.icon}</span>
+              <ScrollIcon distance={30} tilt={12}><span className="material-icons text-orange" style={{ fontSize: '5rem' }}>{slide.icon}</span></ScrollIcon>
             </motion.div>
           </AnimatePresence>
           <span className="absolute bottom-6 right-8 font-horizon text-6xl text-offwhite/5">0{index + 1}</span>
@@ -279,7 +293,11 @@ function Works({ t }) {
                 className={`group relative aspect-[4/5] rounded-2xl overflow-hidden border border-lightblue/10 glass-card flex flex-col justify-end p-6 ${item.link ? 'cursor-pointer' : 'cursor-default'}`}
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-lightblue/15 via-navy to-orange/15 group-hover:scale-110 transition-transform duration-700"></div>
-                <span className="material-icons absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 text-lightblue/30 group-hover:text-orange/70 transition-colors duration-500" style={{ fontSize: '6rem' }}>{item.icon}</span>
+                <span className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                  <ScrollIcon distance={40} tilt={10}>
+                    <span className="material-icons text-lightblue/30 group-hover:text-orange/70 transition-colors duration-500" style={{ fontSize: '6rem' }}>{item.icon}</span>
+                  </ScrollIcon>
+                </span>
                 <div className="relative z-10">
                   <h3 className="text-base font-horizon uppercase text-offwhite group-hover:text-orange transition-colors">{item.title}</h3>
                   <div className="mt-3 flex flex-wrap gap-2">
@@ -344,7 +362,7 @@ function Skills({ t }) {
         >
           {t.items.map((item) => (
             <motion.div key={item.title} variants={staggerItem} className="flex gap-5 group">
-              <span className="material-icons text-4xl text-lightblue group-hover:text-orange transition-colors shrink-0">{item.icon}</span>
+              <ScrollIcon distance={14} tilt={18} className="shrink-0 self-start"><span className="material-icons text-4xl text-lightblue group-hover:text-orange transition-colors">{item.icon}</span></ScrollIcon>
               <div>
                 <h3 className="text-lg font-bold text-offwhite">{item.title}</h3>
                 <p className="mt-2 text-sm text-offwhite/60 leading-relaxed">{item.desc}</p>
@@ -367,7 +385,7 @@ function Roles({ t }) {
     <section className="max-w-7xl mx-auto px-6 py-24">
       <SectionTitle title={t.title} subtitle={t.subtitle} />
       <motion.div
-        className="grid grid-cols-1 md:grid-cols-3 gap-8"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"
         variants={stagger}
         initial="hidden"
         whileInView="show"
@@ -377,7 +395,7 @@ function Roles({ t }) {
           <motion.div key={item.role} variants={staggerItem} className="text-center group">
             <div className="relative mx-auto w-40 h-40 rounded-full p-1 border-2 border-lightblue/20 group-hover:border-orange transition-colors duration-300">
               <div className="w-full h-full rounded-full glass-card flex items-center justify-center overflow-hidden">
-                <span className="material-icons text-lightblue group-hover:text-orange group-hover:scale-110 transition-all duration-300" style={{ fontSize: '4rem' }}>{item.icon}</span>
+                <ScrollIcon distance={16} tilt={14}><span className="material-icons text-lightblue group-hover:text-orange group-hover:scale-110 transition-all duration-300" style={{ fontSize: '4rem' }}>{item.icon}</span></ScrollIcon>
               </div>
             </div>
             <h3 className="mt-6 text-lg font-bold text-offwhite px-4">{item.role}</h3>
@@ -442,7 +460,7 @@ function Follow({ t }) {
     <section className="max-w-7xl mx-auto px-6 py-24">
       <SectionTitle title={t.title} subtitle={t.subtitle} />
       <motion.div
-        className="grid grid-cols-1 md:grid-cols-3 gap-6"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
         variants={stagger}
         initial="hidden"
         whileInView="show"
@@ -461,7 +479,7 @@ function Follow({ t }) {
               className="glass-card rounded-2xl border border-lightblue/10 overflow-hidden group hover:border-orange/40 transition-colors"
             >
               <div className="h-40 bg-gradient-to-br from-lightblue/15 to-orange/10 flex items-center justify-center">
-                <Icon className="text-6xl text-lightblue/50 group-hover:text-orange group-hover:scale-110 transition-all duration-300" />
+                <ScrollIcon distance={22} tilt={12}><Icon className="text-6xl text-lightblue/50 group-hover:text-orange group-hover:scale-110 transition-all duration-300" /></ScrollIcon>
               </div>
               <div className="p-6">
                 <p className="text-xs uppercase tracking-widest text-orange font-semibold">{item.handle}</p>

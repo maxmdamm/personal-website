@@ -1,12 +1,13 @@
 import { Link } from 'react-router-dom'
-import { FaInstagram, FaYoutube, FaLinkedin } from 'react-icons/fa'
+import { FaInstagram, FaYoutube, FaLinkedin, FaGithub } from 'react-icons/fa'
 import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
 
 const socials = [
   { name: 'LinkedIn', href: 'https://linkedin.com/in/maxmdamm', Icon: FaLinkedin },
   { name: 'YouTube', href: 'https://youtube.com/@maxmdamm', Icon: FaYoutube },
-  { name: 'Instagram', href: 'https://instagram.com/maxmdamm', Icon: FaInstagram }
+  { name: 'Instagram', href: 'https://instagram.com/maxmdamm', Icon: FaInstagram },
+  { name: 'GitHub', href: 'https://github.com/maxmdamm', Icon: FaGithub }
 ]
 
 export default function Footer() {
