@@ -117,7 +117,7 @@ export default function About() {
               <h3 className="mb-6 text-xl font-bold text-offwhite font-horizon uppercase">{t.techTitle}</h3>
               
               <div className="flex flex-wrap gap-3">
-                {['React', 'Node.js', 'Python', 'Data Modeling', 'Telemetry Systems', 'Next.js', 'PostgreSQL', 'Framer Motion', 'Tailwind CSS'].map((skill, idx) => (
+                {t.skills.map((skill, idx) => (
                   <span key={idx} className="glass-card px-4 py-2 rounded-lg text-xs font-semibold text-lightblue border border-lightblue/20 hover:border-orange hover:text-orange transition-colors cursor-default">
                     {skill}
                   </span>

@@ -43,16 +43,20 @@ export default function Portfolio() {
       </div>
 
       <motion.div 
-        className="grid grid-cols-1 md:grid-cols-3 auto-rows-[250px] gap-6"
+        className="grid grid-cols-1 md:grid-cols-3 auto-rows-[minmax(250px,auto)] gap-6"
         variants={containerVariants}
         initial="hidden"
         animate="show"
       >
-        {t.projects.map((project, idx) => (
-          <motion.div 
+        {t.projects.map((project, idx) => {
+          const Card = project.link ? motion.a : motion.div
+          const linkProps = project.link ? { href: project.link, target: '_blank', rel: 'noreferrer' } : {}
+          return (
+          <Card 
             key={idx}
+            {...linkProps}
             variants={itemVariants}
-            className={`glass-card rounded-2xl overflow-hidden group relative flex flex-col justify-end p-6 border border-lightblue/10 cursor-pointer ${project.span}`}
+            className={`glass-card rounded-2xl overflow-hidden group relative flex flex-col justify-end p-6 border border-lightblue/10 ${project.link ? 'cursor-pointer' : 'cursor-default'} ${project.span}`}
             whileHover={{ y: -5, boxShadow: "0 20px 40px -15px rgba(137, 194, 217, 0.2)" }}
           >
             {/* Image Placeholder Background */}
@@ -64,11 +68,11 @@ export default function Portfolio() {
 
             {/* Content overlay */}
             <div className="relative z-10 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-              <h3 className="text-2xl font-bold font-horizon uppercase text-offwhite mb-2 group-hover:text-orange transition-colors">
+              <h3 className="text-2xl font-bold font-horizon uppercase text-offwhite mb-2 pr-8 group-hover:text-orange transition-colors">
                 {project.title}
               </h3>
               
-              <p className="text-offwhite/80 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-75">
+              <p className="text-offwhite/80 text-sm mb-4 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300 delay-75">
                 {project.desc}
               </p>
 
@@ -79,9 +83,13 @@ export default function Portfolio() {
                   </span>
                 ))}
               </div>
+              {project.link && (
+                <span className="absolute top-0 right-0 material-icons text-lightblue/60 group-hover:text-orange transition-colors">arrow_outward</span>
+              )}
             </div>
-          </motion.div>
-        ))}
+          </Card>
+          )
+        })}
       </motion.div>
     </motion.div>
   )
