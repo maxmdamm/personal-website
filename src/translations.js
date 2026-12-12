@@ -16,7 +16,7 @@ export const translations = {
       hero: {
         eyebrow: 'Hi, ich bin Max.',
         prefix: 'Ich bin',
-        rotating: ['Student.', 'Head of Marketing & Finance.', 'Tool-Builder.', 'Notion Consultant.'],
+        rotating: ['Student.', 'Head of Marketing & Finance.', 'Co-Founder von RENN.', 'Tool-Builder.', 'Notion Consultant.'],
         intro: 'Ich bringe Menschen, Prozesse und Daten so zusammen, dass am Ende ein Rennauto auf der Strecke steht. Und wo mir Werkzeuge fehlen, baue ich sie selbst.',
         ctaPrimary: 'Zum Portfolio',
         ctaSecondary: 'Über mich',
@@ -50,7 +50,7 @@ export const translations = {
         ],
         items: [
           { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Wearable', 'Biomechanik', 'Marketing & Finance'] },
+          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Co-Founder', 'Wearable', 'Biomechanik'] },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
@@ -58,7 +58,7 @@ export const translations = {
       },
       showcase: {
         title: 'Menschen. Prozesse. Daten.',
-        desc: 'Ich studiere Technologie-orientiertes Management an der TU Braunschweig, bin Head of Marketing & Finance im Lions Racing Team und Werkstudent im Marketing bei FRIDA e.V. Dazwischen: Code und ein bisschen Kreativität.',
+        desc: 'Ich studiere Technologie-orientiertes Management an der TU Braunschweig, bin Head of Marketing & Finance im Lions Racing Team, Co-Founder von RENN und Werkstudent im Marketing bei FRIDA e.V. Dazwischen: Code und ein bisschen Kreativität.',
         ctaPrimary: 'Lebenslauf ansehen',
         ctaSecondary: 'Portfolio'
       },
@@ -79,6 +79,7 @@ export const translations = {
         subtitle: 'Was mich gerade beschäftigt.',
         items: [
           { icon: 'sports_motorsports', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
+          { icon: 'directions_run', role: 'Co-Founder', org: 'RENN' },
           { icon: 'campaign', role: 'Werkstudent Marketing', org: 'FRIDA e.V.' },
           { icon: 'school', role: 'Student, B.Sc. Technologie-orientiertes Management', org: 'TU Braunschweig' },
           { icon: 'workspace_premium', role: 'Certified Notion Consultant', org: 'Notion' }
@@ -90,7 +91,7 @@ export const translations = {
         translation: 'Wenn du an dich glaubst, ist nicht einmal der Himmel deine Grenze.',
       },
       stats: [
-        { value: 10, label: 'Stationen im Lebenslauf' },
+        { value: 11, label: 'Stationen im Lebenslauf' },
         { value: 13, label: 'Skills im Tech Arsenal' },
         { value: 5, label: 'Projekte im Portfolio' },
         { value: 3, suffix: '+', label: 'Jahre Praxiserfahrung' }
@@ -119,7 +120,7 @@ export const translations = {
       titleHighlight: "Lebenslauf",
       title2: ".",
       subtitle: "Si crees en ti, ni el cielo será tu límite.",
-      description: "Ich studiere Technologie-orientiertes Management an der TU Braunschweig. Im Lions Racing Team war ich bis August 2026 Team Principal, seitdem bin ich Head of Marketing & Finance. Außerdem arbeite ich als Werkstudent im Marketing bei FRIDA e.V. Mein Ding: Menschen, Prozesse und Daten so zusammenzubringen, dass am Ende ein Rennauto auf der Strecke steht.\n\nWo mir Werkzeuge fehlen, baue ich sie selbst, wie das CCBOM-Tool für unser Cost Event. Außerdem bin ich Certified Notion Consultant. Und wenn ich nicht in der Werkstatt bin, lebe ich meine kreative Seite mit Video und Sound aus.",
+      description: "Ich studiere Technologie-orientiertes Management an der TU Braunschweig. Im Lions Racing Team war ich bis August 2026 Team Principal, seitdem bin ich Head of Marketing & Finance. Außerdem habe ich RENN mitgegründet und arbeite ich als Werkstudent im Marketing bei FRIDA e.V. Mein Ding: Menschen, Prozesse und Daten so zusammenzubringen, dass am Ende ein Rennauto auf der Strecke steht.\n\nWo mir Werkzeuge fehlen, baue ich sie selbst, wie das CCBOM-Tool für unser Cost Event. Außerdem bin ich Certified Notion Consultant. Und wenn ich nicht in der Werkstatt bin, lebe ich meine kreative Seite mit Video und Sound aus.",
       skills: ["Teamführung", "Sponsoring", "Eventmanagement", "Marketing", "Python", "JavaScript", "React", "Tailwind CSS", "C", "Git", "Notion", "DaVinci Resolve", "Adobe Audition"],
       techTitle: "Tech Arsenal",
       timeline: [
@@ -128,6 +129,12 @@ export const translations = {
           role: "Head of Marketing & Finance",
           company: "Lions Racing Team",
           desc: "Seit August 2026 verantwortlich für Marketing und Finanzen des Formula-Student-Teams."
+        },
+        {
+          year: "heute",
+          role: "Co-Founder",
+          company: "RENN",
+          desc: "Startup für einen Biomechanik-Sensor für ambitionierte Läufer:innen. Ich verantworte Marketing und Finanzen."
         },
         {
           year: "07/2026 - heute",
@@ -214,8 +221,8 @@ export const translations = {
         },
         {
           title: "RENN",
-          desc: "Startup für einen Biomechanik-Sensor für ambitionierte Läufer:innen. Die Vision: Jeder Schritt wird sichtbar. Ich verantworte Marketing und Finanzen.",
-          tags: ["Wearable", "Biomechanik", "Marketing & Finance"],
+          desc: "Startup für einen Biomechanik-Sensor für ambitionierte Läufer:innen. Die Vision: Jeder Schritt wird sichtbar. Als Co-Founder verantworte ich Marketing und Finanzen.",
+          tags: ["Co-Founder", "Wearable", "Biomechanik", "Marketing & Finance"],
           span: "md:col-span-2 md:row-span-1",
           imgClass: "bg-gradient-to-br from-orange/20 to-navy"
         },
@@ -246,7 +253,7 @@ export const translations = {
       hero: {
         eyebrow: "Hi, I'm Max.",
         prefix: "I'm a",
-        rotating: ['Student.', 'Head of Marketing & Finance.', 'Tool Builder.', 'Notion Consultant.'],
+        rotating: ['Student.', 'Head of Marketing & Finance.', 'Co-Founder of RENN.', 'Tool Builder.', 'Notion Consultant.'],
         intro: 'I bring people, processes and data together so that a race car ends up on track. And where tools are missing, I build them myself.',
         ctaPrimary: 'See the portfolio',
         ctaSecondary: 'About me',
@@ -280,7 +287,7 @@ export const translations = {
         ],
         items: [
           { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Wearable', 'Biomechanics', 'Marketing & Finance'] },
+          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Co-Founder', 'Wearable', 'Biomechanics'] },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
@@ -288,7 +295,7 @@ export const translations = {
       },
       showcase: {
         title: 'People. Processes. Data.',
-        desc: 'I study Technology-oriented Management at TU Braunschweig, I am Head of Marketing & Finance at the Lions Racing Team and a working student in marketing at FRIDA e.V. In between: code and a bit of creativity.',
+        desc: 'I study Technology-oriented Management at TU Braunschweig, I am Head of Marketing & Finance at the Lions Racing Team, co-founder of RENN and a working student in marketing at FRIDA e.V. In between: code and a bit of creativity.',
         ctaPrimary: 'View the CV',
         ctaSecondary: 'Portfolio'
       },
@@ -309,6 +316,7 @@ export const translations = {
         subtitle: 'What keeps me busy right now.',
         items: [
           { icon: 'sports_motorsports', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
+          { icon: 'directions_run', role: 'Co-Founder', org: 'RENN' },
           { icon: 'campaign', role: 'Working Student Marketing', org: 'FRIDA e.V.' },
           { icon: 'school', role: 'Student, B.Sc. Technology-oriented Management', org: 'TU Braunschweig' },
           { icon: 'workspace_premium', role: 'Certified Notion Consultant', org: 'Notion' }
@@ -320,7 +328,7 @@ export const translations = {
         translation: 'If you believe in yourself, not even the sky is your limit.',
       },
       stats: [
-        { value: 10, label: 'Stations in my CV' },
+        { value: 11, label: 'Stations in my CV' },
         { value: 13, label: 'Skills in the Tech Arsenal' },
         { value: 5, label: 'Projects in the portfolio' },
         { value: 3, suffix: '+', label: 'Years of hands-on experience' }
@@ -349,7 +357,7 @@ export const translations = {
       titleHighlight: "CV",
       title2: ".",
       subtitle: "Si crees en ti, ni el cielo será tu límite.",
-      description: "I study Technology-oriented Management at TU Braunschweig. At the Lions Racing Team I was Team Principal until August 2026 and have been Head of Marketing & Finance since. I also work as a working student in marketing at FRIDA e.V. My thing: bringing people, processes and data together so that a race car ends up on track.\n\nWhere tools are missing, I build them myself, like the CCBOM tool for our Cost Event. I am also a Certified Notion Consultant. And when I am not in the workshop, I get creative with video and sound.",
+      description: "I study Technology-oriented Management at TU Braunschweig. At the Lions Racing Team I was Team Principal until August 2026 and have been Head of Marketing & Finance since. I also co-founded RENN and work as a working student in marketing at FRIDA e.V. My thing: bringing people, processes and data together so that a race car ends up on track.\n\nWhere tools are missing, I build them myself, like the CCBOM tool for our Cost Event. I am also a Certified Notion Consultant. And when I am not in the workshop, I get creative with video and sound.",
       skills: ["Leadership", "Sponsoring", "Event Management", "Marketing", "Python", "JavaScript", "React", "Tailwind CSS", "C", "Git", "Notion", "DaVinci Resolve", "Adobe Audition"],
       techTitle: "Tech Arsenal",
       timeline: [
@@ -358,6 +366,12 @@ export const translations = {
           role: "Head of Marketing & Finance",
           company: "Lions Racing Team",
           desc: "Since August 2026 responsible for marketing and finance of the Formula Student team."
+        },
+        {
+          year: "present",
+          role: "Co-Founder",
+          company: "RENN",
+          desc: "Startup building a biomechanics sensor for ambitious runners. I am responsible for marketing and finance."
         },
         {
           year: "07/2026 - present",
@@ -444,8 +458,8 @@ export const translations = {
         },
         {
           title: "RENN",
-          desc: "Startup building a biomechanics sensor for ambitious runners. The vision: every step becomes visible. I am responsible for marketing and finance.",
-          tags: ["Wearable", "Biomechanics", "Marketing & Finance"],
+          desc: "Startup building a biomechanics sensor for ambitious runners. The vision: every step becomes visible. As co-founder I am responsible for marketing and finance.",
+          tags: ["Co-Founder", "Wearable", "Biomechanics", "Marketing & Finance"],
           span: "md:col-span-2 md:row-span-1",
           imgClass: "bg-gradient-to-br from-orange/20 to-navy"
         },

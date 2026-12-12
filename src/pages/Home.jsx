@@ -395,14 +395,14 @@ function Roles({ t }) {
     <section className="max-w-7xl mx-auto px-6 py-24">
       <SectionTitle title={t.title} subtitle={t.subtitle} />
       <motion.div
-        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"
+        className="flex flex-wrap justify-center gap-x-8 gap-y-12"
         variants={stagger}
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, amount: 0.2 }}
       >
         {t.items.map((item) => (
-          <motion.div key={item.role} variants={staggerItem} className="text-center group">
+          <motion.div key={item.role + item.org} variants={staggerItem} className="text-center group w-full sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.5rem)] xl:w-[calc(20%-1.6rem)]">
             <div className="relative mx-auto w-40 h-40 rounded-full p-1 border-2 border-lightblue/20 group-hover:border-orange transition-colors duration-300">
               <div className="w-full h-full rounded-full glass-card flex items-center justify-center overflow-hidden">
                 <ScrollIcon distance={16} tilt={14}><span className="material-icons text-lightblue group-hover:text-orange group-hover:scale-110 transition-all duration-300" style={{ fontSize: '4rem' }}>{item.icon}</span></ScrollIcon>
