@@ -15,7 +15,6 @@ export default function Navbar() {
   const navLinks = [
     { name: t.home, path: '/' },
     { name: t.about, path: '/about' },
-    { name: t.road, path: '/road-to-110' },
     { name: t.portfolio, path: '/portfolio' }
   ]
 

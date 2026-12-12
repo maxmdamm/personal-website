@@ -1,10 +1,9 @@
-import { Routes, Route, useLocation } from 'react-router-dom'
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Home from './pages/Home'
 import About from './pages/About'
-import RoadTo110 from './pages/RoadTo110'
 import Portfolio from './pages/Portfolio'
 
 function App() {
@@ -24,7 +23,7 @@ function App() {
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
-            <Route path="/road-to-110" element={<RoadTo110 />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
             <Route path="/portfolio" element={<Portfolio />} />
           </Routes>
         </AnimatePresence>
