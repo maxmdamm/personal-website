@@ -46,11 +46,11 @@ export const translations = {
           { key: 'all', label: 'Alle' },
           { key: 'code', label: 'Code' },
           { key: 'team', label: 'Team' },
-          { key: 'learning', label: 'Lernen' }
+          { key: 'startup', label: 'Startup' }
         ],
         items: [
           { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: '42 Piscine', cat: 'learning', icon: 'terminal', tags: ['C', 'Shell', 'Git'] },
+          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Wearable', 'Biomechanik', 'Marketing & Finance'] },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
@@ -92,7 +92,7 @@ export const translations = {
       stats: [
         { value: 10, label: 'Stationen im Lebenslauf' },
         { value: 13, label: 'Skills im Tech Arsenal' },
-        { value: 4, label: 'Projekte im Portfolio' },
+        { value: 5, label: 'Projekte im Portfolio' },
         { value: 5, label: 'Wochen 42 Piscine' }
       ],
       follow: {
@@ -213,10 +213,17 @@ export const translations = {
           link: "https://github.com/maxmdamm/personal-website"
         },
         {
+          title: "RENN",
+          desc: "Startup für einen Biomechanik-Sensor für ambitionierte Läufer:innen. Die Vision: Jeder Schritt wird sichtbar. Ich verantworte Marketing und Finanzen.",
+          tags: ["Wearable", "Biomechanik", "Marketing & Finance"],
+          span: "md:col-span-2 md:row-span-1",
+          imgClass: "bg-gradient-to-br from-orange/20 to-navy"
+        },
+        {
           title: "42 Piscine",
           desc: "Fünf Wochen Bootcamp an der 42 Wolfsburg, sieben Tage die Woche: Programmieren in C von null auf, peer-to-peer gelernt. Bestanden.",
           tags: ["C", "Shell", "Git"],
-          span: "md:col-span-3 md:row-span-1",
+          span: "md:col-span-1 md:row-span-1",
           imgClass: "bg-gradient-to-t from-lightblue/10 to-navy"
         }
       ]
@@ -269,11 +276,11 @@ export const translations = {
           { key: 'all', label: 'All' },
           { key: 'code', label: 'Code' },
           { key: 'team', label: 'Team' },
-          { key: 'learning', label: 'Learning' }
+          { key: 'startup', label: 'Startup' }
         ],
         items: [
           { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: '42 Piscine', cat: 'learning', icon: 'terminal', tags: ['C', 'Shell', 'Git'] },
+          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Wearable', 'Biomechanics', 'Marketing & Finance'] },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
@@ -315,7 +322,7 @@ export const translations = {
       stats: [
         { value: 10, label: 'Stations in my CV' },
         { value: 13, label: 'Skills in the Tech Arsenal' },
-        { value: 4, label: 'Projects in the portfolio' },
+        { value: 5, label: 'Projects in the portfolio' },
         { value: 5, label: 'Weeks of 42 Piscine' }
       ],
       follow: {
@@ -436,10 +443,17 @@ export const translations = {
           link: "https://github.com/maxmdamm/personal-website"
         },
         {
+          title: "RENN",
+          desc: "Startup building a biomechanics sensor for ambitious runners. The vision: every step becomes visible. I am responsible for marketing and finance.",
+          tags: ["Wearable", "Biomechanics", "Marketing & Finance"],
+          span: "md:col-span-2 md:row-span-1",
+          imgClass: "bg-gradient-to-br from-orange/20 to-navy"
+        },
+        {
           title: "42 Piscine",
           desc: "Five-week bootcamp at 42 Wolfsburg, seven days a week: programming in C from scratch, peer-to-peer learning. Passed.",
           tags: ["C", "Shell", "Git"],
-          span: "md:col-span-3 md:row-span-1",
+          span: "md:col-span-1 md:row-span-1",
           imgClass: "bg-gradient-to-t from-lightblue/10 to-navy"
         }
       ]
