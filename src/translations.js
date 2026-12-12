@@ -52,7 +52,7 @@ export const translations = {
           { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
           { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Wearable', 'Biomechanik', 'Marketing & Finance'] },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
-          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] }
+          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
         all: 'Alle Projekte ansehen'
       },
@@ -282,7 +282,7 @@ export const translations = {
           { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
           { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Wearable', 'Biomechanics', 'Marketing & Finance'] },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
-          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] }
+          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
         all: 'See all projects'
       },

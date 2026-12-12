@@ -4,7 +4,10 @@ import { Link } from 'react-router-dom'
 import { FaLinkedinIn, FaYoutube, FaInstagram, FaGithub } from 'react-icons/fa'
 import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
-import profilePic from '../assets/images/Profile Pic.png'
+import maxAmAuto from '../assets/images/max-am-auto.jpg'
+import lionsTeam from '../assets/images/lions-team.jpg'
+
+const workImages = { team: lionsTeam }
 
 const pageVariants = {
   initial: { opacity: 0, y: 20 },
@@ -292,12 +295,19 @@ function Works({ t }) {
                 transition={{ duration: 0.3 }}
                 className={`group relative aspect-[4/5] rounded-2xl overflow-hidden border border-lightblue/10 glass-card flex flex-col justify-end p-6 ${item.link ? 'cursor-pointer' : 'cursor-default'}`}
               >
-                <div className="absolute inset-0 bg-gradient-to-br from-lightblue/15 via-navy to-orange/15 group-hover:scale-110 transition-transform duration-700"></div>
-                <span className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                {workImages[item.img] ? (
+                  <>
+                    <img src={workImages[item.img]} alt="" className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/60 to-navy/10"></div>
+                  </>
+                ) : (
+                  <div className="absolute inset-0 bg-gradient-to-br from-lightblue/15 via-navy to-orange/15 group-hover:scale-110 transition-transform duration-700"></div>
+                )}
+                {!item.img && <span className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2">
                   <ScrollIcon distance={40} tilt={10}>
                     <span className="material-icons text-lightblue/30 group-hover:text-orange/70 transition-colors duration-500" style={{ fontSize: '6rem' }}>{item.icon}</span>
                   </ScrollIcon>
-                </span>
+                </span>}
                 <div className="relative z-10">
                   <h3 className="text-base font-horizon uppercase text-offwhite group-hover:text-orange transition-colors">{item.title}</h3>
                   <div className="mt-3 flex flex-wrap gap-2">
@@ -327,7 +337,7 @@ function Showcase({ t }) {
         <motion.div {...reveal} className="relative mx-auto">
           <div className="absolute -inset-6 bg-orange/20 blur-[80px] rounded-full"></div>
           <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-[2.5rem] overflow-hidden border-2 border-orange/40 rotate-3 hover:rotate-0 transition-transform duration-500 shadow-2xl">
-            <img src={profilePic} alt="Max Damm" className="w-full h-full object-cover" />
+            <img src={maxAmAuto} alt="Max Damm mit dem Rennwagen des Lions Racing Teams am Hockenheimring" className="w-full h-full object-cover" />
           </div>
           <div className="absolute -bottom-6 -left-6 glass-card border border-lightblue/20 rounded-2xl px-5 py-3 flex items-center gap-3">
             <span className="material-icons text-orange">sports_motorsports</span>
