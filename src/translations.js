@@ -93,7 +93,7 @@ export const translations = {
         { value: 10, label: 'Stationen im Lebenslauf' },
         { value: 13, label: 'Skills im Tech Arsenal' },
         { value: 5, label: 'Projekte im Portfolio' },
-        { value: 5, label: 'Wochen 42 Piscine' }
+        { value: 3, suffix: '+', label: 'Jahre Praxiserfahrung' }
       ],
       follow: {
         title: 'Folge mir.',
@@ -323,7 +323,7 @@ export const translations = {
         { value: 10, label: 'Stations in my CV' },
         { value: 13, label: 'Skills in the Tech Arsenal' },
         { value: 5, label: 'Projects in the portfolio' },
-        { value: 5, label: 'Weeks of 42 Piscine' }
+        { value: 3, suffix: '+', label: 'Years of hands-on experience' }
       ],
       follow: {
         title: 'Follow me.',

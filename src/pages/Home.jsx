@@ -444,7 +444,7 @@ function Stats({ items }) {
         {items.map((item) => (
           <motion.div key={item.label} {...reveal} className="text-center">
             <div className="text-5xl md:text-6xl font-horizon text-transparent bg-clip-text bg-gradient-to-br from-orange to-lightblue">
-              <Counter value={item.value} />
+              <Counter value={item.value} />{item.suffix}
             </div>
             <p className="mt-3 text-sm uppercase tracking-widest text-offwhite/60 font-semibold">{item.label}</p>
           </motion.div>
