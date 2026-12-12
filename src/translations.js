@@ -5,24 +5,112 @@ export const translations = {
       about: 'Über Mich',
       portfolio: 'Portfolio'
     },
+    footer: {
+      tagline: 'Student. Team Principal. Datengetrieben.',
+      navTitle: 'Navigation',
+      contactTitle: 'Kontakt',
+      socialTitle: 'Social'
+    },
     home: {
       title: 'MAX DAMM',
-      subtitle1: 'Student. Team Principal. ',
-      subtitleHighlight: 'Datengetrieben.',
-      cards: [
-        {
-          title: "Über Mich",
-          desc: "Der Lebenslauf. Team Principal Erfahrung.",
-          icon: "engineering",
-          link: "/about"
-        },
-        {
-          title: "Portfolio",
-          desc: "Echte Projekte: Tools, Teams und Code.",
-          icon: "dashboard_customize",
-          link: "/portfolio"
-        }
-      ]
+      hero: {
+        eyebrow: 'Hi, ich bin Max.',
+        prefix: 'Ich bin',
+        rotating: ['Student.', 'Team Principal.', 'Tool-Builder.', 'Notion Consultant.'],
+        intro: 'Ich bringe Menschen, Prozesse und Daten so zusammen, dass am Ende ein Rennauto auf der Strecke steht. Und wo mir Werkzeuge fehlen, baue ich sie selbst.',
+        ctaPrimary: 'Zum Portfolio',
+        ctaSecondary: 'Über mich',
+        scroll: 'Scrollen'
+      },
+      focus: [
+        { icon: 'groups', title: 'Teams führen', desc: 'Als Team Principal koordiniere ich das Lions Racing Team: Personal, Events und Sponsoren.' },
+        { icon: 'build', title: 'Tools bauen', desc: 'Wo Werkzeuge fehlen, schreibe ich sie selbst, zum Beispiel das CCBOM-Tool für unser Cost Event.' },
+        { icon: 'workspace_premium', title: 'Notion', desc: 'Certified Notion Consultant: Strukturen und Workflows, die Teams wirklich nutzen.' },
+        { icon: 'movie', title: 'Video & Sound', desc: 'Die kreative Seite: Schnitt und Sound Design mit DaVinci Resolve und Adobe Audition.' }
+      ],
+      spotlight: {
+        eyebrow: 'Spotlight',
+        title: 'CCBOM-Tool',
+        cta: 'Auf GitHub ansehen',
+        link: 'https://github.com/maxmdamm/automatic-ccbom',
+        slides: [
+          { icon: 'list_alt', title: 'Stückliste pflegen.', desc: 'Eine Web-App für das Formula Student Cost Event, in der das Team die komplette Stückliste an einem Ort pflegt.' },
+          { icon: 'calculate', title: 'Kosten und CO2e rechnen.', desc: 'Das Tool rechnet Kosten und CO2e automatisch und zeigt, wo noch Lücken sind.' },
+          { icon: 'description', title: 'Abgabe auf Knopfdruck.', desc: 'Die Abgabe-Dateien werden automatisch erzeugt. Damit kleinere Teams mehr holen als meine 35 von 150 Punkten.' }
+        ]
+      },
+      works: {
+        title: 'Ausgewählte Arbeiten.',
+        subtitle: 'Vom Rennteam bis zum eigenen Code: Projekte, an denen ich wirklich gearbeitet habe.',
+        filters: [
+          { key: 'all', label: 'Alle' },
+          { key: 'code', label: 'Code' },
+          { key: 'team', label: 'Team' },
+          { key: 'learning', label: 'Lernen' }
+        ],
+        items: [
+          { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
+          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] },
+          { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
+          { title: '42 Piscine', cat: 'learning', icon: 'terminal', tags: ['C', 'Shell', 'Git'] }
+        ],
+        all: 'Alle Projekte ansehen'
+      },
+      showcase: {
+        title: 'Menschen. Prozesse. Daten.',
+        desc: 'Ich studiere Technologie-orientiertes Management an der TU Braunschweig und leite als Team Principal das Lions Racing Team. Dazwischen: Marketing, Code und ein bisschen Kreativität.',
+        ctaPrimary: 'Lebenslauf ansehen',
+        ctaSecondary: 'Portfolio'
+      },
+      skills: {
+        title: 'Was ich mitbringe.',
+        items: [
+          { icon: 'flag', title: 'Teamführung', desc: 'Teamkoordination und Personalmanagement im Formula-Student-Team.' },
+          { icon: 'handshake', title: 'Sponsoring & Events', desc: 'Sponsorenakquise und -betreuung, Eventmanagement vom Businessplan bis zur Umsetzung.' },
+          { icon: 'campaign', title: 'Marketing', desc: 'Social Media, Performance Marketing, Kooperationen und Konkurrenzanalysen.' },
+          { icon: 'code', title: 'Web & Code', desc: 'Python, JavaScript, React und Tailwind CSS. Dazu C und Git aus der 42 Piscine.' },
+          { icon: 'dashboard_customize', title: 'Notion', desc: 'Certified Notion Consultant: Systeme, die Ordnung in Teams und Projekte bringen.' },
+          { icon: 'graphic_eq', title: 'Video & Sound', desc: 'Videoschnitt und Sound Design mit DaVinci Resolve und Adobe Audition.' }
+        ],
+        more: 'Mehr erfahren'
+      },
+      roles: {
+        title: 'Aktuelle Rollen.',
+        subtitle: 'Was mich gerade beschäftigt.',
+        items: [
+          { icon: 'sports_motorsports', role: 'Team Principal', org: 'Lions Racing Team' },
+          { icon: 'school', role: 'Student, B.Sc. Technologie-orientiertes Management', org: 'TU Braunschweig' },
+          { icon: 'workspace_premium', role: 'Certified Notion Consultant', org: 'Notion' }
+        ]
+      },
+      quote: {
+        eyebrow: 'Mein Motto',
+        text: 'Si crees en ti, ni el cielo será tu límite.',
+        translation: 'Wenn du an dich glaubst, ist nicht einmal der Himmel deine Grenze.',
+      },
+      stats: [
+        { value: 8, label: 'Stationen im Lebenslauf' },
+        { value: 13, label: 'Skills im Tech Arsenal' },
+        { value: 4, label: 'Projekte im Portfolio' },
+        { value: 5, label: 'Wochen 42 Piscine' }
+      ],
+      follow: {
+        title: 'Folge mir.',
+        subtitle: 'Hier findest du mich außerhalb dieser Seite.',
+        items: [
+          { platform: 'LinkedIn', handle: 'in/maxmdamm', desc: 'Lebenslauf, Team und Projekte.', link: 'https://linkedin.com/in/maxmdamm' },
+          { platform: 'YouTube', handle: '@maxmdamm', desc: 'Videos und die kreative Seite.', link: 'https://youtube.com/@maxmdamm' },
+          { platform: 'Instagram', handle: '@maxmdamm', desc: 'Einblicke zwischendurch.', link: 'https://instagram.com/maxmdamm' }
+        ],
+        open: 'Öffnen'
+      },
+      cta: {
+        title: 'Lass uns reden.',
+        desc: 'Projekt, Sponsoring oder einfach eine Frage? Schreib mir.',
+        mail: 'hi@maxmdamm.com',
+        primary: 'Mail schreiben',
+        secondary: 'LinkedIn'
+      }
     },
     about: {
       title1: "Der ",
@@ -126,24 +214,112 @@ export const translations = {
       about: 'About',
       portfolio: 'Portfolio'
     },
+    footer: {
+      tagline: 'Student. Team Principal. Data-Driven.',
+      navTitle: 'Navigation',
+      contactTitle: 'Contact',
+      socialTitle: 'Social'
+    },
     home: {
       title: 'MAX DAMM',
-      subtitle1: 'Student. Team Principal. ',
-      subtitleHighlight: 'Data-Driven.',
-      cards: [
-        {
-          title: "About Me",
-          desc: "The CV. Team Principal experience.",
-          icon: "engineering",
-          link: "/about"
-        },
-        {
-          title: "Portfolio",
-          desc: "Real projects: tools, teams and code.",
-          icon: "dashboard_customize",
-          link: "/portfolio"
-        }
-      ]
+      hero: {
+        eyebrow: "Hi, I'm Max.",
+        prefix: "I'm a",
+        rotating: ['Student.', 'Team Principal.', 'Tool Builder.', 'Notion Consultant.'],
+        intro: 'I bring people, processes and data together so that a race car ends up on track. And where tools are missing, I build them myself.',
+        ctaPrimary: 'See the portfolio',
+        ctaSecondary: 'About me',
+        scroll: 'Scroll'
+      },
+      focus: [
+        { icon: 'groups', title: 'Leading teams', desc: 'As Team Principal I coordinate the Lions Racing Team: people, events and sponsors.' },
+        { icon: 'build', title: 'Building tools', desc: 'Where tools are missing, I write them myself, like the CCBOM tool for our Cost Event.' },
+        { icon: 'workspace_premium', title: 'Notion', desc: 'Certified Notion Consultant: structures and workflows that teams actually use.' },
+        { icon: 'movie', title: 'Video & Sound', desc: 'The creative side: editing and sound design with DaVinci Resolve and Adobe Audition.' }
+      ],
+      spotlight: {
+        eyebrow: 'Spotlight',
+        title: 'CCBOM Tool',
+        cta: 'View on GitHub',
+        link: 'https://github.com/maxmdamm/automatic-ccbom',
+        slides: [
+          { icon: 'list_alt', title: 'Manage the BOM.', desc: 'A web app for the Formula Student Cost Event where the team keeps the whole bill of materials in one place.' },
+          { icon: 'calculate', title: 'Calculate cost and CO2e.', desc: 'The tool calculates cost and CO2e automatically and shows where gaps remain.' },
+          { icon: 'description', title: 'Submission in one click.', desc: 'The submission files are generated automatically. So smaller teams can score more than my 35 of 150 points.' }
+        ]
+      },
+      works: {
+        title: 'Selected Work.',
+        subtitle: 'From the race team to my own code: projects I actually worked on.',
+        filters: [
+          { key: 'all', label: 'All' },
+          { key: 'code', label: 'Code' },
+          { key: 'team', label: 'Team' },
+          { key: 'learning', label: 'Learning' }
+        ],
+        items: [
+          { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
+          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', tags: ['Leadership', 'Sponsoring', 'Events'] },
+          { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
+          { title: '42 Piscine', cat: 'learning', icon: 'terminal', tags: ['C', 'Shell', 'Git'] }
+        ],
+        all: 'See all projects'
+      },
+      showcase: {
+        title: 'People. Processes. Data.',
+        desc: 'I study Technology-oriented Management at TU Braunschweig and lead the Lions Racing Team as Team Principal. In between: marketing, code and a bit of creativity.',
+        ctaPrimary: 'View the CV',
+        ctaSecondary: 'Portfolio'
+      },
+      skills: {
+        title: 'What I bring.',
+        items: [
+          { icon: 'flag', title: 'Leadership', desc: 'Team coordination and personnel management in a Formula Student team.' },
+          { icon: 'handshake', title: 'Sponsoring & Events', desc: 'Sponsor acquisition and care, event management from business plan to execution.' },
+          { icon: 'campaign', title: 'Marketing', desc: 'Social media, performance marketing, partnerships and competitive analysis.' },
+          { icon: 'code', title: 'Web & Code', desc: 'Python, JavaScript, React and Tailwind CSS. Plus C and Git from the 42 Piscine.' },
+          { icon: 'dashboard_customize', title: 'Notion', desc: 'Certified Notion Consultant: systems that bring order to teams and projects.' },
+          { icon: 'graphic_eq', title: 'Video & Sound', desc: 'Video editing and sound design with DaVinci Resolve and Adobe Audition.' }
+        ],
+        more: 'Learn more'
+      },
+      roles: {
+        title: 'Current Roles.',
+        subtitle: 'What keeps me busy right now.',
+        items: [
+          { icon: 'sports_motorsports', role: 'Team Principal', org: 'Lions Racing Team' },
+          { icon: 'school', role: 'Student, B.Sc. Technology-oriented Management', org: 'TU Braunschweig' },
+          { icon: 'workspace_premium', role: 'Certified Notion Consultant', org: 'Notion' }
+        ]
+      },
+      quote: {
+        eyebrow: 'My motto',
+        text: 'Si crees en ti, ni el cielo será tu límite.',
+        translation: 'If you believe in yourself, not even the sky is your limit.',
+      },
+      stats: [
+        { value: 8, label: 'Stations in my CV' },
+        { value: 13, label: 'Skills in the Tech Arsenal' },
+        { value: 4, label: 'Projects in the portfolio' },
+        { value: 5, label: 'Weeks of 42 Piscine' }
+      ],
+      follow: {
+        title: 'Follow me.',
+        subtitle: 'Where to find me beyond this page.',
+        items: [
+          { platform: 'LinkedIn', handle: 'in/maxmdamm', desc: 'CV, team and projects.', link: 'https://linkedin.com/in/maxmdamm' },
+          { platform: 'YouTube', handle: '@maxmdamm', desc: 'Videos and the creative side.', link: 'https://youtube.com/@maxmdamm' },
+          { platform: 'Instagram', handle: '@maxmdamm', desc: 'Glimpses in between.', link: 'https://instagram.com/maxmdamm' }
+        ],
+        open: 'Open'
+      },
+      cta: {
+        title: "Let's talk.",
+        desc: 'A project, sponsoring or just a question? Write me.',
+        mail: 'hi@maxmdamm.com',
+        primary: 'Send a mail',
+        secondary: 'LinkedIn'
+      }
     },
     about: {
       title1: "The ",

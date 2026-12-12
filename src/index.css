@@ -39,3 +39,17 @@
 ::-webkit-scrollbar-thumb:hover {
   @apply bg-lightblue/60;
 }
+
+/* Horizon display font (files in src/assets/fonts) */
+@font-face {
+  font-family: 'Horizon';
+  src: url('./assets/fonts/Horizon-Font/Horizon.woff2') format('woff2'),
+       url('./assets/fonts/Horizon-Font/Horizon.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  scroll-behavior: smooth;
+}
