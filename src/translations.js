@@ -29,7 +29,7 @@ export const translations = {
       titleHighlight: "Lebenslauf",
       title2: ".",
       subtitle: "Si crees en ti, ni el cielo será tu límite.",
-      description: "Ich studiere Technologie-orientiertes Management an der TU Braunschweig und leite als Team Principal das Lions Racing Team. Mein Ding: Menschen, Prozesse und Daten so zusammenzubringen, dass am Ende ein Rennauto auf der Strecke steht.\n\nWo mir Werkzeuge fehlen, baue ich sie selbst, wie das CCBOM-Tool für unser Cost Event. Und wenn ich nicht in der Werkstatt bin, lebe ich meine kreative Seite mit Video und Sound aus.",
+      description: "Ich studiere Technologie-orientiertes Management an der TU Braunschweig und leite als Team Principal das Lions Racing Team. Mein Ding: Menschen, Prozesse und Daten so zusammenzubringen, dass am Ende ein Rennauto auf der Strecke steht.\n\nWo mir Werkzeuge fehlen, baue ich sie selbst, wie das CCBOM-Tool für unser Cost Event. Außerdem bin ich Certified Notion Consultant. Und wenn ich nicht in der Werkstatt bin, lebe ich meine kreative Seite mit Video und Sound aus.",
       skills: ["Teamführung", "Sponsoring", "Eventmanagement", "Marketing", "Python", "JavaScript", "React", "Tailwind CSS", "C", "Git", "Notion", "DaVinci Resolve", "Adobe Audition"],
       techTitle: "Tech Arsenal",
       timeline: [
@@ -150,7 +150,7 @@ export const translations = {
       titleHighlight: "CV",
       title2: ".",
       subtitle: "Si crees en ti, ni el cielo será tu límite.",
-      description: "I study Technology-oriented Management at TU Braunschweig and lead the Lions Racing Team as Team Principal. My thing: bringing people, processes and data together so that a race car ends up on track.\n\nWhere tools are missing, I build them myself, like the CCBOM tool for our Cost Event. And when I am not in the workshop, I get creative with video and sound.",
+      description: "I study Technology-oriented Management at TU Braunschweig and lead the Lions Racing Team as Team Principal. My thing: bringing people, processes and data together so that a race car ends up on track.\n\nWhere tools are missing, I build them myself, like the CCBOM tool for our Cost Event. I am also a Certified Notion Consultant. And when I am not in the workshop, I get creative with video and sound.",
       skills: ["Leadership", "Sponsoring", "Event Management", "Marketing", "Python", "JavaScript", "React", "Tailwind CSS", "C", "Git", "Notion", "DaVinci Resolve", "Adobe Audition"],
       techTitle: "Tech Arsenal",
       timeline: [
