@@ -27,7 +27,7 @@ export default function Portfolio() {
 
   return (
     <motion.div 
-      className="max-w-7xl mx-auto px-6 py-20 min-h-screen"
+      className="max-w-7xl mx-auto px-6 py-20 min-h-svh"
       initial="initial"
       animate="in"
       exit="out"
@@ -78,7 +78,7 @@ export default function Portfolio() {
 
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag, tIdx) => (
-                  <span key={tIdx} className="bg-lightblue text-navy text-xs font-bold px-2.5 py-1 rounded shadow-sm">
+                  <span key={tIdx} className="bg-lightblue text-navy text-xs font-bold px-2.5 py-1 rounded">
                     {tag}
                   </span>
                 ))}

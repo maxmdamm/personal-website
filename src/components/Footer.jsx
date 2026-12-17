@@ -56,7 +56,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-lightblue/10">
-        <div className="max-w-7xl mx-auto px-6 py-5 text-xs text-offwhite/50 font-semibold tracking-wide">
+        <div className="max-w-7xl mx-auto px-6 py-5 text-xs text-offwhite/60 font-semibold tracking-wide">
           © Max Damm 2026
         </div>
       </div>

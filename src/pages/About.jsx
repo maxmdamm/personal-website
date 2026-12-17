@@ -29,7 +29,7 @@ export default function About() {
 
   return (
     <motion.div 
-      className="max-w-7xl mx-auto px-6 py-20 min-h-screen"
+      className="max-w-7xl mx-auto px-6 py-20 min-h-svh"
       initial="initial"
       animate="in"
       exit="out"
@@ -42,12 +42,12 @@ export default function About() {
           <div className="sticky top-32 glass-card p-8 rounded-2xl border border-lightblue/10">
             <div className="w-32 h-32 rounded-full overflow-hidden border-2 border-orange/50 p-1 mb-6 bg-navy shadow-[0_0_30px_rgba(242,100,25,0.15)] mx-auto lg:mx-0">
               <div className="w-full h-full bg-navy flex items-center justify-center rounded-full overflow-hidden relative group">
-                <img src={profilePic} alt="Profile" className="w-full h-full object-cover" />
+                <img src={profilePic} alt="Max Damm" className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-orange/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
               </div>
             </div>
 
-            <h1 className="text-4xl font-horizon uppercase tracking-tight text-offwhite mb-2 text-center lg:text-left">
+            <h1 className="text-2xl sm:text-4xl font-horizon uppercase tracking-tight text-offwhite mb-2 text-center lg:text-left">
               {t.title1}<span className="text-orange">{t.titleHighlight}</span>{t.title2}
             </h1>
             <h2 className="text-sm uppercase tracking-widest text-lightblue/80 font-semibold mb-6 text-center lg:text-left">
@@ -103,7 +103,7 @@ export default function About() {
                   <span className="material-icons text-xs mr-2 opacity-70">corporate_fare</span>
                   {item.company}
                 </h4>
-                <p className="mb-4 text-sm font-normal text-offwhite/60 leading-relaxed max-w-2xl bg-black/20 p-5 rounded-xl border border-lightblue/5">
+                <p className="mb-4 text-sm font-normal text-offwhite/70 leading-relaxed max-w-2xl bg-navy/60 p-5 rounded-xl border border-lightblue/5">
                   {item.desc}
                 </p>
               </motion.div>
@@ -112,7 +112,7 @@ export default function About() {
             {/* Tech Skills */}
             <motion.div className="ml-8 relative mt-20" variants={itemVariants}>
               <span className="absolute -left-[41px] top-1.5 flex h-5 w-5 rounded-full bg-navy border-2 border-lightblue items-center justify-center ring-4 ring-navy">
-                <span className="material-icons text-[10px] text-lightblue">code</span>
+                <span className="material-icons text-xs text-lightblue">code</span>
               </span>
               <h3 className="mb-6 text-xl font-bold text-offwhite font-horizon uppercase">{t.techTitle}</h3>
               
