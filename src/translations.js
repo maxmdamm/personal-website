@@ -50,7 +50,7 @@ export const translations = {
         ],
         items: [
           { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Co-Founder', 'Wearable', 'Biomechanik'], link: 'https://renn.fitness' },
+          { title: 'RENN', cat: 'startup', icon: 'directions_run', logo: 'renn', tags: ['Co-Founder', 'Wearable', 'Biomechanik'], link: 'https://renn.fitness' },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
@@ -79,7 +79,7 @@ export const translations = {
         subtitle: 'Was mich gerade beschäftigt.',
         items: [
           { icon: 'sports_motorsports', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
-          { icon: 'directions_run', role: 'Co-Founder', org: 'RENN' },
+          { icon: 'directions_run', logo: 'renn', role: 'Co-Founder', org: 'RENN' },
           { icon: 'campaign', role: 'Werkstudent Marketing', org: 'FRIDA e.V.' },
           { icon: 'school', role: 'Student, B.Sc. Technologie-orientiertes Management', org: 'TU Braunschweig' },
           { icon: 'workspace_premium', role: 'Certified Notion Consultant', org: 'Notion' }
@@ -128,6 +128,7 @@ export const translations = {
           year: "heute",
           role: "Co-Founder",
           company: "RENN",
+          logo: "renn",
           link: "https://renn.fitness",
           desc: "Startup für einen Biomechanik-Sensor für ambitionierte Läufer:innen. Ich verantworte Marketing und Finanzen."
         },
@@ -225,7 +226,8 @@ export const translations = {
           desc: "Startup für einen Biomechanik-Sensor für ambitionierte Läufer:innen. Die Vision: Jeder Schritt wird sichtbar. Als Co-Founder verantworte ich Marketing und Finanzen.",
           tags: ["Co-Founder", "Wearable", "Biomechanik", "Marketing & Finance"],
           span: "md:col-span-2 md:row-span-1",
-          imgClass: "bg-gradient-to-br from-orange/20 to-navy",
+          imgClass: "bg-gradient-to-br from-[#8B2F2F] via-[#5a2433] to-navy",
+          logo: "renn",
           link: "https://renn.fitness"
         },
         {
@@ -289,7 +291,7 @@ export const translations = {
         ],
         items: [
           { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Co-Founder', 'Wearable', 'Biomechanics'], link: 'https://renn.fitness' },
+          { title: 'RENN', cat: 'startup', icon: 'directions_run', logo: 'renn', tags: ['Co-Founder', 'Wearable', 'Biomechanics'], link: 'https://renn.fitness' },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
@@ -318,7 +320,7 @@ export const translations = {
         subtitle: 'What keeps me busy right now.',
         items: [
           { icon: 'sports_motorsports', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
-          { icon: 'directions_run', role: 'Co-Founder', org: 'RENN' },
+          { icon: 'directions_run', logo: 'renn', role: 'Co-Founder', org: 'RENN' },
           { icon: 'campaign', role: 'Working Student Marketing', org: 'FRIDA e.V.' },
           { icon: 'school', role: 'Student, B.Sc. Technology-oriented Management', org: 'TU Braunschweig' },
           { icon: 'workspace_premium', role: 'Certified Notion Consultant', org: 'Notion' }
@@ -367,6 +369,7 @@ export const translations = {
           year: "present",
           role: "Co-Founder",
           company: "RENN",
+          logo: "renn",
           link: "https://renn.fitness",
           desc: "Startup building a biomechanics sensor for ambitious runners. I am responsible for marketing and finance."
         },
@@ -464,7 +467,8 @@ export const translations = {
           desc: "Startup building a biomechanics sensor for ambitious runners. The vision: every step becomes visible. As co-founder I am responsible for marketing and finance.",
           tags: ["Co-Founder", "Wearable", "Biomechanics", "Marketing & Finance"],
           span: "md:col-span-2 md:row-span-1",
-          imgClass: "bg-gradient-to-br from-orange/20 to-navy",
+          imgClass: "bg-gradient-to-br from-[#8B2F2F] via-[#5a2433] to-navy",
+          logo: "renn",
           link: "https://renn.fitness"
         },
         {

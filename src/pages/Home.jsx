@@ -6,8 +6,10 @@ import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
 import maxAmAuto from '../assets/images/max-am-auto.jpg'
 import lionsTeam from '../assets/images/lions-team.jpg'
+import rennMark from '../assets/logos/renn-mark-crimson.svg'
 
 const workImages = { team: lionsTeam }
+const logos = { renn: rennMark }
 
 const pageVariants = {
   initial: { opacity: 0, y: 20 },
@@ -295,7 +297,13 @@ function Works({ t }) {
                 transition={{ duration: 0.3 }}
                 className={`group relative aspect-[4/5] rounded-2xl overflow-hidden border border-lightblue/10 glass-card flex flex-col justify-end p-6 ${item.link ? 'cursor-pointer' : 'cursor-default'}`}
               >
-                {workImages[item.img] ? (
+                {logos[item.logo] ? (
+                  <>
+                    <div className="absolute inset-0 bg-[#8B2F2F]"></div>
+                    <img src={logos[item.logo]} alt="" className="absolute top-[38%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-4/5 group-hover:scale-110 transition-transform duration-700" />
+                    <div className="absolute inset-x-0 bottom-0 h-1/2 bg-eased-navy"></div>
+                  </>
+                ) : workImages[item.img] ? (
                   <>
                     <img src={workImages[item.img]} alt="" className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                     <div className="absolute inset-0 bg-eased-navy"></div>
@@ -303,7 +311,7 @@ function Works({ t }) {
                 ) : (
                   <div className="absolute inset-0 bg-gradient-to-br from-lightblue/15 via-navy to-orange/15 group-hover:scale-110 transition-transform duration-700"></div>
                 )}
-                {!item.img && <span className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                {!item.img && !item.logo && <span className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2">
                   <ScrollIcon distance={40} tilt={10}>
                     <span className="material-icons text-lightblue/30 group-hover:text-orange/70 transition-colors duration-500" style={{ fontSize: '6rem' }}>{item.icon}</span>
                   </ScrollIcon>
@@ -405,7 +413,11 @@ function Roles({ t }) {
           <motion.div key={item.role + item.org} variants={staggerItem} className="text-center group w-full sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.5rem)] xl:w-[calc(20%-1.6rem)]">
             <div className="relative mx-auto w-40 h-40 rounded-full p-1 border-2 border-lightblue/20 group-hover:border-orange transition-colors duration-300">
               <div className="w-full h-full rounded-full glass-card flex items-center justify-center overflow-hidden">
-                <ScrollIcon distance={16} tilt={14}><span className="material-icons text-lightblue group-hover:text-orange group-hover:scale-110 transition-all duration-300" style={{ fontSize: '4rem' }}>{item.icon}</span></ScrollIcon>
+                {logos[item.logo] ? (
+                  <img src={logos[item.logo]} alt={item.org} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                ) : (
+                  <ScrollIcon distance={16} tilt={14}><span className="material-icons text-lightblue group-hover:text-orange group-hover:scale-110 transition-all duration-300" style={{ fontSize: '4rem' }}>{item.icon}</span></ScrollIcon>
+                )}
               </div>
             </div>
             <h3 className="mt-6 text-lg font-bold text-offwhite px-4">{item.role}</h3>
