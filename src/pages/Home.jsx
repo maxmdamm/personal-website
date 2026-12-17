@@ -7,9 +7,11 @@ import { translations } from '../translations'
 import maxAmAuto from '../assets/images/max-am-auto.jpg'
 import lionsTeam from '../assets/images/lions-team.jpg'
 import rennMark from '../assets/logos/renn-mark-crimson.svg'
+import lionsIcon from '../assets/logos/lions-icon-white.svg'
 
 const workImages = { team: lionsTeam }
-const logos = { renn: rennMark }
+const logos = { renn: rennMark, lions: lionsIcon }
+const roleLogoFit = { lions: 'object-contain p-9' }
 
 const pageVariants = {
   initial: { opacity: 0, y: 20 },
@@ -297,16 +299,17 @@ function Works({ t }) {
                 transition={{ duration: 0.3 }}
                 className={`group relative aspect-[4/5] rounded-2xl overflow-hidden border border-lightblue/10 glass-card flex flex-col justify-end p-6 ${item.link ? 'cursor-pointer' : 'cursor-default'}`}
               >
-                {logos[item.logo] ? (
+                {workImages[item.img] ? (
+                  <>
+                    <img src={workImages[item.img]} alt="" className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    <div className="absolute inset-0 bg-eased-navy"></div>
+                    {logos[item.logo] && <img src={logos[item.logo]} alt="" className="absolute z-10 top-5 left-5 h-12 w-auto drop-shadow-lg" />}
+                  </>
+                ) : logos[item.logo] ? (
                   <>
                     <div className="absolute inset-0 bg-[#8B2F2F]"></div>
                     <img src={logos[item.logo]} alt="" className="absolute top-[38%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-4/5 group-hover:scale-110 transition-transform duration-700" />
                     <div className="absolute inset-x-0 bottom-0 h-1/2 bg-eased-navy"></div>
-                  </>
-                ) : workImages[item.img] ? (
-                  <>
-                    <img src={workImages[item.img]} alt="" className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                    <div className="absolute inset-0 bg-eased-navy"></div>
                   </>
                 ) : (
                   <div className="absolute inset-0 bg-gradient-to-br from-lightblue/15 via-navy to-orange/15 group-hover:scale-110 transition-transform duration-700"></div>
@@ -414,7 +417,7 @@ function Roles({ t }) {
             <div className="relative mx-auto w-40 h-40 rounded-full p-1 border-2 border-lightblue/20 group-hover:border-orange transition-colors duration-300">
               <div className="w-full h-full rounded-full glass-card flex items-center justify-center overflow-hidden">
                 {logos[item.logo] ? (
-                  <img src={logos[item.logo]} alt={item.org} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                  <img src={logos[item.logo]} alt={item.org} className={`w-full h-full ${roleLogoFit[item.logo] || 'object-cover'} group-hover:scale-110 transition-transform duration-300`} />
                 ) : (
                   <ScrollIcon distance={16} tilt={14}><span className="material-icons text-lightblue group-hover:text-orange group-hover:scale-110 transition-all duration-300" style={{ fontSize: '4rem' }}>{item.icon}</span></ScrollIcon>
                 )}

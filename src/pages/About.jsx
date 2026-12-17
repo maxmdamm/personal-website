@@ -4,8 +4,9 @@ import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
 import profilePic from '../assets/images/Profile Pic.png'
 import rennMark from '../assets/logos/renn-mark-crimson.svg'
+import lionsIcon from '../assets/logos/lions-icon-white.svg'
 
-const logos = { renn: rennMark }
+const logos = { renn: rennMark, lions: lionsIcon }
 
 const timelineVariants = {
   hidden: { opacity: 0 },
@@ -104,7 +105,7 @@ export default function About() {
                 </h3>
                 <h4 className="text-sm font-semibold text-lightblue mb-4 tracking-wide flex items-center">
                   {logos[item.logo] ? (
-                    <img src={logos[item.logo]} alt="" className="w-5 h-5 rounded mr-2" />
+                    <img src={logos[item.logo]} alt="" className="w-5 h-5 rounded mr-2 object-contain" />
                   ) : (
                     <span className="material-icons text-xs mr-2 opacity-70">corporate_fare</span>
                   )}

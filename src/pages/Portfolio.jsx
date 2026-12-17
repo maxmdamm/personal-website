@@ -2,8 +2,10 @@ import { motion } from 'framer-motion'
 import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
 import rennWordmark from '../assets/logos/renn-wordmark-white.svg'
+import lionsWordmark from '../assets/logos/lions-wordmark-white.svg'
 
-const logos = { renn: rennWordmark }
+const logos = { renn: rennWordmark, lions: lionsWordmark }
+const logoSize = { lions: 'h-14 md:h-20' }
 
 const pageVariants = {
   initial: { opacity: 0, scale: 0.98 },
@@ -70,7 +72,7 @@ export default function Portfolio() {
             </div>
 
             {logos[project.logo] && (
-              <img src={logos[project.logo]} alt={project.title} className="absolute z-10 top-6 left-6 h-8 md:h-10 w-auto" />
+              <img src={logos[project.logo]} alt={project.title} className={`absolute z-10 top-6 left-6 w-auto ${logoSize[project.logo] || 'h-8 md:h-10'}`} />
             )}
 
             {/* Content overlay */}
