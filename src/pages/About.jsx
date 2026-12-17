@@ -3,6 +3,9 @@ import { FaLinkedinIn, FaYoutube, FaInstagram, FaEnvelope } from 'react-icons/fa
 import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
 import profilePic from '../assets/images/Profile Pic.png'
+import rennMark from '../assets/logos/renn-mark-crimson.svg'
+
+const logos = { renn: rennMark }
 
 const timelineVariants = {
   hidden: { opacity: 0 },
@@ -100,7 +103,11 @@ export default function About() {
                   </span>
                 </h3>
                 <h4 className="text-sm font-semibold text-lightblue mb-4 tracking-wide flex items-center">
-                  <span className="material-icons text-xs mr-2 opacity-70">corporate_fare</span>
+                  {logos[item.logo] ? (
+                    <img src={logos[item.logo]} alt="" className="w-5 h-5 rounded mr-2" />
+                  ) : (
+                    <span className="material-icons text-xs mr-2 opacity-70">corporate_fare</span>
+                  )}
                   {item.link ? (
                     <a href={item.link} target="_blank" rel="noreferrer" className="group/link inline-flex items-center gap-1 hover:text-orange transition-colors">
                       <span className="underline decoration-lightblue/40 underline-offset-4 group-hover/link:decoration-orange">{item.company}</span>

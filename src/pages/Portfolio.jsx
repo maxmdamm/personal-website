@@ -1,6 +1,9 @@
 import { motion } from 'framer-motion'
 import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
+import rennWordmark from '../assets/logos/renn-wordmark-white.svg'
+
+const logos = { renn: rennWordmark }
 
 const pageVariants = {
   initial: { opacity: 0, scale: 0.98 },
@@ -66,9 +69,13 @@ export default function Portfolio() {
               <div className="absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '20px 20px' }}></div>
             </div>
 
+            {logos[project.logo] && (
+              <img src={logos[project.logo]} alt={project.title} className="absolute z-10 top-6 left-6 h-8 md:h-10 w-auto" />
+            )}
+
             {/* Content overlay */}
             <div className="relative z-10 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-              <h3 className="text-2xl font-bold font-horizon uppercase text-offwhite mb-2 pr-8 group-hover:text-orange transition-colors">
+              <h3 className={`text-2xl font-bold font-horizon uppercase text-offwhite mb-2 pr-8 group-hover:text-orange transition-colors ${logos[project.logo] ? 'sr-only' : ''}`}>
                 {project.title}
               </h3>
               
