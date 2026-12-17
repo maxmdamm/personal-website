@@ -101,7 +101,12 @@ export default function About() {
                 </h3>
                 <h4 className="text-sm font-semibold text-lightblue mb-4 tracking-wide flex items-center">
                   <span className="material-icons text-xs mr-2 opacity-70">corporate_fare</span>
-                  {item.company}
+                  {item.link ? (
+                    <a href={item.link} target="_blank" rel="noreferrer" className="group/link inline-flex items-center gap-1 hover:text-orange transition-colors">
+                      <span className="underline decoration-lightblue/40 underline-offset-4 group-hover/link:decoration-orange">{item.company}</span>
+                      <span className="material-icons text-sm">arrow_outward</span>
+                    </a>
+                  ) : item.company}
                 </h4>
                 <p className="mb-4 text-sm font-normal text-offwhite/70 leading-relaxed max-w-2xl bg-navy/60 p-5 rounded-xl border border-lightblue/5">
                   {item.desc}
