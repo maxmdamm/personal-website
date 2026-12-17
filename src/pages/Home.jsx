@@ -61,14 +61,14 @@ function SectionTitle({ title, subtitle, center = true }) {
 }
 
 function PrimaryButton({ to, href, children }) {
-  const cls = 'inline-flex items-center gap-2 px-6 py-3 rounded-full bg-orange text-navy font-bold text-sm tracking-wide hover:shadow-[0_10px_30px_-8px_rgba(242,100,25,0.7)] hover:-translate-y-0.5 transition-all duration-300'
+  const cls = 'inline-flex items-center gap-2 whitespace-nowrap px-6 py-3 rounded-full bg-orange text-navy font-bold text-sm tracking-wide hover:shadow-[0_10px_30px_-8px_rgba(242,100,25,0.7)] hover:-translate-y-0.5 transition-all duration-300'
   const icon = <span className="material-icons text-base">arrow_forward</span>
   if (to) return <Link to={to} className={cls}>{children}{icon}</Link>
   return <a href={href} target={href?.startsWith('http') ? '_blank' : undefined} rel="noreferrer" className={cls}>{children}{icon}</a>
 }
 
 function GhostButton({ to, href, children }) {
-  const cls = 'inline-flex items-center gap-2 px-6 py-3 rounded-full border border-lightblue/30 text-offwhite font-semibold text-sm tracking-wide hover:border-orange hover:text-orange transition-colors duration-300'
+  const cls = 'inline-flex items-center gap-2 whitespace-nowrap px-6 py-3 rounded-full border border-lightblue/30 text-offwhite font-semibold text-sm tracking-wide hover:border-orange hover:text-orange transition-colors duration-300'
   if (to) return <Link to={to} className={cls}>{children}</Link>
   return <a href={href} target={href?.startsWith('http') ? '_blank' : undefined} rel="noreferrer" className={cls}>{children}</a>
 }
@@ -82,7 +82,7 @@ function Hero({ t, title }) {
   }, [t.rotating.length])
 
   return (
-    <section className="min-h-[calc(100vh-5rem)] flex flex-col justify-center items-center text-center px-6 relative">
+    <section className="min-h-[calc(100svh-5rem)] flex flex-col justify-center items-center text-center px-6 relative">
       <motion.p
         className="uppercase tracking-[0.3em] text-xs md:text-sm text-lightblue/80 font-semibold mb-6"
         initial={{ opacity: 0, y: -10 }}
@@ -92,7 +92,7 @@ function Hero({ t, title }) {
         {t.eyebrow}
       </motion.p>
       <motion.h1
-        className="text-6xl md:text-8xl lg:text-9xl font-horizon uppercase text-transparent bg-clip-text bg-gradient-to-br from-offwhite via-offwhite to-lightblue drop-shadow-xl tracking-tighter"
+        className="text-6xl md:text-8xl lg:text-9xl font-horizon uppercase text-transparent bg-clip-text bg-gradient-to-br from-offwhite via-offwhite to-lightblue drop-shadow-[0_12px_24px_rgba(5,14,28,0.55)] tracking-tighter"
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.8, type: 'spring', bounce: 0.4 }}
@@ -101,7 +101,7 @@ function Hero({ t, title }) {
       </motion.h1>
 
       <motion.div
-        className="mt-6 text-xl md:text-3xl font-light text-lightblue/80 tracking-wide flex flex-wrap justify-center items-baseline gap-x-3"
+        className="mt-6 text-xl md:text-3xl font-normal text-lightblue/80 tracking-wide flex flex-wrap justify-center items-baseline gap-x-3"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.4, duration: 0.8 }}
@@ -144,7 +144,7 @@ function Hero({ t, title }) {
 
       <motion.a
         href="#focus"
-        className="absolute bottom-8 inset-x-0 mx-auto w-fit flex flex-col items-center text-lightblue/50 hover:text-orange transition-colors text-[10px] uppercase tracking-[0.3em]"
+        className="absolute bottom-8 inset-x-0 mx-auto w-fit flex flex-col items-center text-lightblue/50 hover:text-orange transition-colors text-xs font-semibold uppercase tracking-[0.3em]"
         animate={{ y: [0, 8, 0] }}
         transition={{ repeat: Infinity, duration: 2 }}
       >
@@ -273,7 +273,7 @@ function Works({ t }) {
           <button
             key={f.key}
             onClick={() => setFilter(f.key)}
-            className={`px-5 py-2 rounded-full text-sm font-semibold transition-colors border ${filter === f.key ? 'bg-orange text-navy border-orange' : 'border-lightblue/20 text-offwhite/70 hover:text-orange hover:border-orange/50'}`}
+            className={`whitespace-nowrap px-5 py-2 rounded-full text-sm font-semibold transition-colors border ${filter === f.key ? 'bg-orange text-navy border-orange' : 'border-lightblue/20 text-offwhite/70 hover:text-orange hover:border-orange/50'}`}
           >
             {f.label}
           </button>
@@ -298,7 +298,7 @@ function Works({ t }) {
                 {workImages[item.img] ? (
                   <>
                     <img src={workImages[item.img]} alt="" className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/60 to-navy/10"></div>
+                    <div className="absolute inset-0 bg-eased-navy"></div>
                   </>
                 ) : (
                   <div className="absolute inset-0 bg-gradient-to-br from-lightblue/15 via-navy to-orange/15 group-hover:scale-110 transition-transform duration-700"></div>
@@ -312,7 +312,7 @@ function Works({ t }) {
                   <h3 className="text-base font-horizon uppercase text-offwhite group-hover:text-orange transition-colors">{item.title}</h3>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {item.tags.map((tag) => (
-                      <span key={tag} className="bg-lightblue text-navy text-[11px] font-bold px-2 py-0.5 rounded">{tag}</span>
+                      <span key={tag} className="bg-lightblue text-navy text-xs font-bold px-2 py-0.5 rounded">{tag}</span>
                     ))}
                   </div>
                 </div>
@@ -424,9 +424,8 @@ function Quote({ t }) {
       <div className="absolute inset-0 bg-gradient-to-r from-orange/10 via-navy to-lightblue/10"></div>
       <motion.div {...reveal} className="relative max-w-4xl mx-auto px-6 text-center">
         <p className="uppercase tracking-[0.3em] text-xs text-orange font-semibold">{t.eyebrow}</p>
-        <span className="block font-horizon text-8xl text-lightblue/20 leading-none mt-6">“</span>
-        <blockquote className="-mt-6 text-2xl md:text-4xl font-light italic text-offwhite leading-snug">
-          {t.text}
+        <blockquote className="mt-8 text-2xl md:text-4xl font-normal italic text-offwhite leading-snug">
+          <span aria-hidden="true" className="relative inline-block w-0 -translate-x-[0.45em] text-orange">“</span>{t.text}<span aria-hidden="true" className="text-orange">”</span>
         </blockquote>
         <p className="mt-6 text-lightblue/70">{t.translation}</p>
       </motion.div>
@@ -453,7 +452,7 @@ function Stats({ items }) {
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-10">
         {items.map((item) => (
           <motion.div key={item.label} {...reveal} className="text-center">
-            <div className="text-5xl md:text-6xl font-horizon text-transparent bg-clip-text bg-gradient-to-br from-orange to-lightblue">
+            <div className="text-5xl md:text-6xl font-horizon tabular-nums text-transparent bg-clip-text bg-gradient-to-br from-orange to-lightblue">
               <Counter value={item.value} />{item.suffix}
             </div>
             <p className="mt-3 text-sm uppercase tracking-widest text-offwhite/60 font-semibold">{item.label}</p>

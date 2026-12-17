@@ -10,7 +10,7 @@ function App() {
   const location = useLocation()
 
   return (
-    <div className="min-h-screen flex flex-col relative w-full overflow-hidden">
+    <div className="min-h-svh flex flex-col relative w-full overflow-hidden">
       {/* Background Decorator / Noise could go here */}
       <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, #89c2d9 1px, transparent 0)', backgroundSize: '40px 40px' }}></div>
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-lightblue/10 rounded-full blur-[120px] pointer-events-none -translate-y-1/2 translate-x-1/2"></div>

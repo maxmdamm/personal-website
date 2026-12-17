@@ -66,16 +66,18 @@ export default function Navbar() {
         {/* Right Nav (Flag Toggle + Mobile Menu Icon) */}
         <div className="flex items-center space-x-4 shrink-0">
           <button 
-            onClick={toggleLanguage} 
-            className="text-2xl hover:scale-110 transition-transform focus:outline-none"
+            onClick={toggleLanguage} aria-label={language === 'de' ? 'Switch to English' : 'Auf Deutsch wechseln'} 
+            className="text-2xl hover:scale-110 transition-transform rounded"
             title={language === 'de' ? 'Switch to English' : 'Auf Deutsch wechseln'}
           >
             {language === 'de' ? '🇬🇧' : '🇩🇪'}
           </button>
 
           <button 
-            className="md:hidden text-offwhite hover:text-orange transition-colors focus:outline-none"
+            className="md:hidden text-offwhite hover:text-orange transition-colors rounded"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-label={mobileMenuOpen ? 'Menü schließen' : 'Menü öffnen'}
+            aria-expanded={mobileMenuOpen}
           >
             <span className="material-icons">{mobileMenuOpen ? 'close' : 'menu'}</span>
           </button>

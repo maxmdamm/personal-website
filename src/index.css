@@ -10,6 +10,18 @@
   
   h1, h2, h3, h4, h5, h6 {
     @apply font-bold;
+    text-wrap: balance;
+  }
+
+  /* Visible focus ring for keyboard users, in the brand orange */
+  :focus-visible {
+    outline: 2px solid theme('colors.orange.DEFAULT');
+    outline-offset: 3px;
+  }
+
+  /* Hanging punctuation where the browser supports it */
+  blockquote {
+    hanging-punctuation: first last;
   }
 }
 
@@ -18,6 +30,24 @@
     font-family: 'Horizon', 'Syncopate', sans-serif;
   }
   
+  /* Eased navy overlay: many stops instead of a linear fade, so there is no hard band */
+  .bg-eased-navy {
+    background-image: linear-gradient(
+      to top,
+      rgba(16, 37, 66, 1) 0%,
+      rgba(16, 37, 66, 0.96) 10%,
+      rgba(16, 37, 66, 0.88) 20%,
+      rgba(16, 37, 66, 0.76) 30%,
+      rgba(16, 37, 66, 0.62) 40%,
+      rgba(16, 37, 66, 0.48) 50%,
+      rgba(16, 37, 66, 0.35) 60%,
+      rgba(16, 37, 66, 0.24) 70%,
+      rgba(16, 37, 66, 0.16) 80%,
+      rgba(16, 37, 66, 0.11) 90%,
+      rgba(16, 37, 66, 0.1) 100%
+    );
+  }
+
   .glass-card {
     background: rgba(16, 37, 66, 0.6);
     backdrop-filter: blur(12px);
