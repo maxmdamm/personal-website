@@ -50,7 +50,7 @@ export const translations = {
         ],
         items: [
           { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Co-Founder', 'Wearable', 'Biomechanik'] },
+          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Co-Founder', 'Wearable', 'Biomechanik'], link: 'https://renn.fitness' },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
@@ -125,16 +125,17 @@ export const translations = {
       techTitle: "Tech Arsenal",
       timeline: [
         {
+          year: "heute",
+          role: "Co-Founder",
+          company: "RENN",
+          link: "https://renn.fitness",
+          desc: "Startup für einen Biomechanik-Sensor für ambitionierte Läufer:innen. Ich verantworte Marketing und Finanzen."
+        },
+        {
           year: "08/2026 - heute",
           role: "Head of Marketing & Finance",
           company: "Lions Racing Team",
           desc: "Seit August 2026 verantwortlich für Marketing und Finanzen des Formula-Student-Teams."
-        },
-        {
-          year: "heute",
-          role: "Co-Founder",
-          company: "RENN",
-          desc: "Startup für einen Biomechanik-Sensor für ambitionierte Läufer:innen. Ich verantworte Marketing und Finanzen."
         },
         {
           year: "07/2026 - heute",
@@ -224,7 +225,8 @@ export const translations = {
           desc: "Startup für einen Biomechanik-Sensor für ambitionierte Läufer:innen. Die Vision: Jeder Schritt wird sichtbar. Als Co-Founder verantworte ich Marketing und Finanzen.",
           tags: ["Co-Founder", "Wearable", "Biomechanik", "Marketing & Finance"],
           span: "md:col-span-2 md:row-span-1",
-          imgClass: "bg-gradient-to-br from-orange/20 to-navy"
+          imgClass: "bg-gradient-to-br from-orange/20 to-navy",
+          link: "https://renn.fitness"
         },
         {
           title: "42 Piscine",
@@ -287,7 +289,7 @@ export const translations = {
         ],
         items: [
           { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
-          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Co-Founder', 'Wearable', 'Biomechanics'] },
+          { title: 'RENN', cat: 'startup', icon: 'directions_run', tags: ['Co-Founder', 'Wearable', 'Biomechanics'], link: 'https://renn.fitness' },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
@@ -362,16 +364,17 @@ export const translations = {
       techTitle: "Tech Arsenal",
       timeline: [
         {
+          year: "present",
+          role: "Co-Founder",
+          company: "RENN",
+          link: "https://renn.fitness",
+          desc: "Startup building a biomechanics sensor for ambitious runners. I am responsible for marketing and finance."
+        },
+        {
           year: "08/2026 - present",
           role: "Head of Marketing & Finance",
           company: "Lions Racing Team",
           desc: "Since August 2026 responsible for marketing and finance of the Formula Student team."
-        },
-        {
-          year: "present",
-          role: "Co-Founder",
-          company: "RENN",
-          desc: "Startup building a biomechanics sensor for ambitious runners. I am responsible for marketing and finance."
         },
         {
           year: "07/2026 - present",
@@ -461,7 +464,8 @@ export const translations = {
           desc: "Startup building a biomechanics sensor for ambitious runners. The vision: every step becomes visible. As co-founder I am responsible for marketing and finance.",
           tags: ["Co-Founder", "Wearable", "Biomechanics", "Marketing & Finance"],
           span: "md:col-span-2 md:row-span-1",
-          imgClass: "bg-gradient-to-br from-orange/20 to-navy"
+          imgClass: "bg-gradient-to-br from-orange/20 to-navy",
+          link: "https://renn.fitness"
         },
         {
           title: "42 Piscine",
