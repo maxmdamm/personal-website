@@ -52,7 +52,7 @@ export const translations = {
           { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
           { title: 'RENN', cat: 'startup', icon: 'directions_run', logo: 'renn', tags: ['Co-Founder', 'Wearable', 'Biomechanik'], link: 'https://renn.fitness' },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
-          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
+          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', logo: 'lions', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
         all: 'Alle Projekte ansehen'
       },
@@ -78,7 +78,7 @@ export const translations = {
         title: 'Aktuelle Rollen.',
         subtitle: 'Was mich gerade beschäftigt.',
         items: [
-          { icon: 'sports_motorsports', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
+          { icon: 'sports_motorsports', logo: 'lions', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
           { icon: 'directions_run', logo: 'renn', role: 'Co-Founder', org: 'RENN' },
           { icon: 'campaign', role: 'Werkstudent Marketing', org: 'FRIDA e.V.' },
           { icon: 'school', role: 'Student, B.Sc. Technologie-orientiertes Management', org: 'TU Braunschweig' },
@@ -136,6 +136,7 @@ export const translations = {
           year: "08/2026 - heute",
           role: "Head of Marketing & Finance",
           company: "Lions Racing Team",
+          logo: "lions",
           desc: "Seit August 2026 verantwortlich für Marketing und Finanzen des Formula-Student-Teams."
         },
         {
@@ -148,6 +149,7 @@ export const translations = {
           year: "2024 - 08/2026",
           role: "Team Principal & Formula Student",
           company: "Lions Racing Team",
+          logo: "lions",
           desc: "Start im Bereich Organisation und Marketing (Businessplan & Eventmanagement). Von 2024 bis August 2026 Team Principal. Hauptaufgaben: Teamkoordination, Eventmanagement, Personalmanagement, Sponsorenakquise und -betreuung."
         },
         {
@@ -208,6 +210,7 @@ export const translations = {
         },
         {
           title: "Lions Racing Team",
+          logo: "lions",
           desc: "Formula-Student-Team der TU Braunschweig. Bis August 2026 Team Principal (Teamkoordination, Personal, Events, Sponsorenakquise und -betreuung), seitdem Head of Marketing & Finance.",
           tags: ["Leadership", "Sponsoring", "Eventmanagement"],
           span: "md:col-span-1 md:row-span-1",
@@ -293,7 +296,7 @@ export const translations = {
           { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
           { title: 'RENN', cat: 'startup', icon: 'directions_run', logo: 'renn', tags: ['Co-Founder', 'Wearable', 'Biomechanics'], link: 'https://renn.fitness' },
           { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
-          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', tags: ['Leadership', 'Sponsoring', 'Events'] }
+          { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', logo: 'lions', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
         all: 'See all projects'
       },
@@ -319,7 +322,7 @@ export const translations = {
         title: 'Current Roles.',
         subtitle: 'What keeps me busy right now.',
         items: [
-          { icon: 'sports_motorsports', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
+          { icon: 'sports_motorsports', logo: 'lions', role: 'Head of Marketing & Finance', org: 'Lions Racing Team' },
           { icon: 'directions_run', logo: 'renn', role: 'Co-Founder', org: 'RENN' },
           { icon: 'campaign', role: 'Working Student Marketing', org: 'FRIDA e.V.' },
           { icon: 'school', role: 'Student, B.Sc. Technology-oriented Management', org: 'TU Braunschweig' },
@@ -377,6 +380,7 @@ export const translations = {
           year: "08/2026 - present",
           role: "Head of Marketing & Finance",
           company: "Lions Racing Team",
+          logo: "lions",
           desc: "Since August 2026 responsible for marketing and finance of the Formula Student team."
         },
         {
@@ -389,6 +393,7 @@ export const translations = {
           year: "2024 - 08/2026",
           role: "Team Principal & Formula Student",
           company: "Lions Racing Team",
+          logo: "lions",
           desc: "Started in Organisation and Marketing (Business Plan & Event Management). Team Principal from 2024 to August 2026. Main tasks: Team Coordination, Event Management, Personnel Management, Sponsor Acquisition."
         },
         {
@@ -449,6 +454,7 @@ export const translations = {
         },
         {
           title: "Lions Racing Team",
+          logo: "lions",
           desc: "TU Braunschweig's Formula Student team. Team Principal until August 2026 (team coordination, people, events, sponsor acquisition and care), Head of Marketing & Finance since.",
           tags: ["Leadership", "Sponsoring", "Event Management"],
           span: "md:col-span-1 md:row-span-1",
