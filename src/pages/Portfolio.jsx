@@ -3,9 +3,10 @@ import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
 import rennWordmark from '../assets/logos/renn-wordmark-white.svg'
 import lionsWordmark from '../assets/logos/lions-wordmark-white.svg'
+import ccbomCombo from '../assets/logos/ccbom-combo-white.png'
 
-const logos = { renn: rennWordmark, lions: lionsWordmark }
-const logoSize = { lions: 'h-14 md:h-20' }
+const logos = { renn: rennWordmark, lions: lionsWordmark, ccbom: ccbomCombo }
+const logoSize = { lions: 'h-14 md:h-20', ccbom: 'h-14 md:h-24' }
 
 const pageVariants = {
   initial: { opacity: 0, scale: 0.98 },
@@ -71,6 +72,9 @@ export default function Portfolio() {
               <div className="absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '20px 20px' }}></div>
             </div>
 
+            {project.logo === 'md' && (
+              <span aria-hidden="true" className="absolute z-10 top-6 left-6 font-horizon font-bold tracking-widest text-offwhite text-3xl md:text-4xl">MD<span className="text-orange">.</span></span>
+            )}
             {logos[project.logo] && (
               <img src={logos[project.logo]} alt={project.title} className={`absolute z-10 top-6 left-6 w-auto ${logoSize[project.logo] || 'h-8 md:h-10'}`} />
             )}
