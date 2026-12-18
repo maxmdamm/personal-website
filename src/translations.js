@@ -49,9 +49,9 @@ export const translations = {
           { key: 'startup', label: 'Startup' }
         ],
         items: [
-          { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
+          { title: 'CCBOM-Tool', cat: 'code', icon: 'precision_manufacturing', logo: 'ccbom', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
           { title: 'RENN', cat: 'startup', icon: 'directions_run', logo: 'renn', tags: ['Co-Founder', 'Wearable', 'Biomechanik'], link: 'https://renn.fitness' },
-          { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
+          { title: 'maxmdamm.com', cat: 'code', icon: 'web', logo: 'md', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', logo: 'lions', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
         all: 'Alle Projekte ansehen'
@@ -202,6 +202,7 @@ export const translations = {
       projects: [
         {
           title: "CCBOM-Tool",
+          logo: "ccbom",
           desc: "Web-App für das Formula Student Cost Event: Stückliste pflegen, Kosten und CO2e rechnen, Lücken finden und die Abgabe-Dateien automatisch erzeugen. Damit kleinere Teams mehr holen als meine 35 von 150 Punkten.",
           tags: ["Python", "FastAPI", "JavaScript", "SQLite"],
           span: "md:col-span-2 md:row-span-2",
@@ -218,6 +219,7 @@ export const translations = {
         },
         {
           title: "maxmdamm.com",
+          logo: "md",
           desc: "Diese Website: zweisprachig, animiert und selbst gebaut.",
           tags: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
           span: "md:col-span-1 md:row-span-1",
@@ -293,9 +295,9 @@ export const translations = {
           { key: 'startup', label: 'Startup' }
         ],
         items: [
-          { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
+          { title: 'CCBOM Tool', cat: 'code', icon: 'precision_manufacturing', logo: 'ccbom', tags: ['Python', 'FastAPI', 'SQLite'], link: 'https://github.com/maxmdamm/automatic-ccbom' },
           { title: 'RENN', cat: 'startup', icon: 'directions_run', logo: 'renn', tags: ['Co-Founder', 'Wearable', 'Biomechanics'], link: 'https://renn.fitness' },
-          { title: 'maxmdamm.com', cat: 'code', icon: 'web', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
+          { title: 'maxmdamm.com', cat: 'code', icon: 'web', logo: 'md', tags: ['React', 'Tailwind CSS', 'Vite'], link: 'https://github.com/maxmdamm/personal-website' },
           { title: 'Lions Racing Team', cat: 'team', icon: 'sports_motorsports', img: 'team', logo: 'lions', tags: ['Leadership', 'Sponsoring', 'Events'] }
         ],
         all: 'See all projects'
@@ -446,6 +448,7 @@ export const translations = {
       projects: [
         {
           title: "CCBOM Tool",
+          logo: "ccbom",
           desc: "Web app for the Formula Student Cost Event: manage the bill of materials, calculate cost and CO2e, find gaps and generate the submission files automatically. So smaller teams can score more than my 35 of 150 points.",
           tags: ["Python", "FastAPI", "JavaScript", "SQLite"],
           span: "md:col-span-2 md:row-span-2",
@@ -462,6 +465,7 @@ export const translations = {
         },
         {
           title: "maxmdamm.com",
+          logo: "md",
           desc: "This website: bilingual, animated and built by me.",
           tags: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
           span: "md:col-span-1 md:row-span-1",

@@ -8,9 +8,12 @@ import maxAmAuto from '../assets/images/max-am-auto.jpg'
 import lionsTeam from '../assets/images/lions-team.jpg'
 import rennMark from '../assets/logos/renn-mark-crimson.svg'
 import lionsIcon from '../assets/logos/lions-icon-white.svg'
+import ccbomIcon from '../assets/logos/ccbom-icon-red.png'
 
 const workImages = { team: lionsTeam }
-const logos = { renn: rennMark, lions: lionsIcon }
+const logos = { renn: rennMark, lions: lionsIcon, ccbom: ccbomIcon }
+const workLogoBg = { renn: 'bg-[#8B2F2F]' }
+const workLogoSize = { ccbom: 'w-3/5' }
 const roleLogoFit = { lions: 'object-contain p-9' }
 
 const pageVariants = {
@@ -305,10 +308,16 @@ function Works({ t }) {
                     <div className="absolute inset-0 bg-eased-navy"></div>
                     {logos[item.logo] && <img src={logos[item.logo]} alt="" className="absolute z-10 top-5 left-5 h-12 w-auto drop-shadow-lg" />}
                   </>
+                ) : item.logo === 'md' ? (
+                  <>
+                    <div className="absolute inset-0 bg-gradient-to-br from-lightblue/15 via-navy to-orange/15"></div>
+                    <span aria-hidden="true" className="absolute top-[38%] left-1/2 -translate-x-1/2 -translate-y-1/2 font-horizon font-bold tracking-widest text-offwhite text-6xl group-hover:scale-110 transition-transform duration-700">MD<span className="text-orange">.</span></span>
+                    <div className="absolute inset-x-0 bottom-0 h-1/2 bg-eased-navy"></div>
+                  </>
                 ) : logos[item.logo] ? (
                   <>
-                    <div className="absolute inset-0 bg-[#8B2F2F]"></div>
-                    <img src={logos[item.logo]} alt="" className="absolute top-[38%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-4/5 group-hover:scale-110 transition-transform duration-700" />
+                    <div className={`absolute inset-0 ${workLogoBg[item.logo] || 'bg-gradient-to-br from-lightblue/15 via-navy to-orange/15'}`}></div>
+                    <img src={logos[item.logo]} alt="" className={`absolute top-[38%] left-1/2 -translate-x-1/2 -translate-y-1/2 ${workLogoSize[item.logo] || 'w-4/5'} group-hover:scale-110 transition-transform duration-700`} />
                     <div className="absolute inset-x-0 bottom-0 h-1/2 bg-eased-navy"></div>
                   </>
                 ) : (
