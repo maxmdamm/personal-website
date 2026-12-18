@@ -12,8 +12,8 @@ import ccbomIcon from '../assets/logos/ccbom-icon-red.png'
 
 const workImages = { team: lionsTeam }
 const logos = { renn: rennMark, lions: lionsIcon, ccbom: ccbomIcon }
-const workLogoBg = { renn: 'bg-[#8B2F2F]' }
-const workLogoSize = { ccbom: 'w-3/5' }
+const workLogoBg = { renn: 'bg-[#8B2F2F]', ccbom: 'bg-[#E62821]' }
+const workLogoSize = { ccbom: 'w-5/6 !top-[36%]' }
 const roleLogoFit = { lions: 'object-contain p-9' }
 
 const pageVariants = {
